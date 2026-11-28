@@ -1,0 +1,53 @@
+name: Math Behind AI
+on:
+  pull_request:
+    paths:
+      - 'AI/Math-Behind-AI/**'
+      - '.github/workflows/math-behind-ai.yml'
+  push:
+    branches: [main, content/math-behind-ai]
+    paths:
+      - 'AI/Math-Behind-AI/**'
+      - '.github/workflows/math-behind-ai.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  numerical-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: AI/Math-Behind-AI
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest -v test_course
+      - run: python render.py
+      - run: python verify_metrics.py
+  learning-experience:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: AI/Math-Behind-AI
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt nbconvert==7.16.6 ipykernel==6.29.5 playwright==1.62.0
+      - run: python -m ipykernel install --user --name python3
+      - run: python -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=180 --ExecutePreprocessor.kernel_name=python3 --output-dir=output --output=workbook.executed.ipynb workbook.ipynb
+      - run: python -m playwright install --with-deps chromium
+      - run: python browser_smoke.py

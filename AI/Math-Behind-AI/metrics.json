@@ -1,0 +1,24 @@
+{
+  "logistic": {
+    "initial_loss": 0.6931471805599453,
+    "last_loss": 0.1255278476097796,
+    "held_out_accuracy": 0.95
+  },
+  "optimizer": {
+    "gd": 3.504867159836062e-07,
+    "momentum": 0.0010545641231087307,
+    "adam": 0.002003522882367774
+  },
+  "decoder": {
+    "initial_cross_entropy": 2.0493451284398136,
+    "last_batch_cross_entropy": 0.010339214542806187,
+    "generated": "i love data science we love math and art"
+  },
+  "diffusion": {
+    "steps": 12000,
+    "initial_100_mean_mse": 0.41988407275820266,
+    "final_100_mean_mse": 0.27740937972717844,
+    "generated_count": 1200,
+    "finite": true
+  }
+}
