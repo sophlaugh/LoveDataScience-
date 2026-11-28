@@ -1,0 +1,10 @@
+source.webm
+excerpt.mp4
+preview_*.png
+silent_render.mp4
+LoveDataScience_*.wav
+LoveDataScience_*.mp3
+LoveDataScience_*.mp4
+LoveDataScience_*.mov
+__pycache__/
+.venv/
