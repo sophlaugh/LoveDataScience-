@@ -1,0 +1,3 @@
+AI for Seniors - Chapter 3
+This is my practice document.
+I can send and retrieve a file.
