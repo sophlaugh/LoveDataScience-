@@ -5,4 +5,6 @@ Exploring mathematics, data science, AI and creative computing through reproduci
 
 - **[A Curve Without an End — The Mathematics of a Torus Knot](Mathematics/Torus-Knot/)** — illustrated PDF guide, executable Python source, and creative experiments.
 
+- **[The Algorithm of a Dance — Charlie Chaplin through code](Creative-Computing/Chaplin-Dance/)** — complete Python ASCII renderer, motion analysis, original piano score, multimedia build pipeline and technical declarations.
+
 Follow [@lovedatascience on Instagram](https://www.instagram.com/lovedatascience/). Let's learn and create together! ❤️
