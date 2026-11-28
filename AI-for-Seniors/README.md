@@ -4,7 +4,7 @@
 
 Read the [online textbook](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/).
 
-This book is published in installments. The preface, [Chapter 1: The Computer and Its Physical Components](Chapters/01-The-Computer-and-Its-Physical-Components/), and [Chapter 2: Operating Systems, Files and Folders](Chapters/02-Operating-Systems-Files-and-Folders/) are available. The full planned 25-chapter contents appears on the opening page.
+This book is published in installments. The preface, [Chapter 1: The Computer and Its Physical Components](Chapters/01-The-Computer-and-Its-Physical-Components/), [Chapter 2: Operating Systems, Files and Folders](Chapters/02-Operating-Systems-Files-and-Folders/), and [Chapter 3: The Internet and Cloud Computing](Chapters/03-The-Internet-and-Cloud-Computing/) are available. The full planned 25-chapter contents appears on the opening page.
 
 ## AI_Senior editorial standard
 
