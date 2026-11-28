@@ -1,15 +1,19 @@
 # The Math Behind AI
 ### Five projects to understand AI by building it from scratch
-**LoveDataScience ♥** · [Online course](index.html) · [Workbook](workbook.ipynb)
+**LoveDataScience ♥** · [Online course](index.html) · [Workbook](workbook.ipynb) · [Project glossary](glossary.html)
 
-Build a classifier, an optimizer, an automatic differentiation engine, a causal
-attention decoder, and a diffusion model. The projects are connected: learn how
+Build a classifier, a model that assigns categories; an optimizer, a rule for
+learning from gradients; an automatic differentiation engine, a tool that
+calculates derivatives from operations; a causal attention decoder, a model
+that predicts the next token using permitted context; and a diffusion
+model, a learned process that generates samples from random noise. The projects are connected: learn how
 predictions become losses, how gradients change parameters, how gradients flow
 backward, how tokens exchange information, and how a network learns to reverse noise.
 
-Every core algorithm is implemented in Python/NumPy; no scikit-learn, PyTorch,
+Every core algorithm is implemented in Python and NumPy, a numerical-array library; no scikit-learn, PyTorch,
 TensorFlow, pretrained weights, external APIs, downloads, or GPU required.
-Matplotlib is used only to generate figures. All datasets are synthetic. These
+Matplotlib, a plotting library, is used only to generate figures. All datasets
+are synthetic, meaning that we generate them computationally. These
 are transparent educational models, not production AI systems.
 
 ## Start here
@@ -42,6 +46,10 @@ template using the same modules; install JupyterLab separately if desired
 (`python -m pip install jupyterlab`). Run it from this folder. Internet access
 is needed only to install packages. The CI notebook job executes a fresh copy
 using a Python 3 kernel; the committed template remains free of stale outputs.
+
+## How to study
+
+Read the online explanation, work through the hand calculation, then run the Python program. Each lab connects mathematical notation to a specific function and includes an experiment you can change. The [83-term glossary](glossary.html) defines vocabulary using concrete examples from the five projects. The [full notes](lessons.md) retain the complete equations and worked exercises.
 
 ## Curriculum and milestones
 
