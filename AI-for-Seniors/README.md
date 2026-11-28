@@ -4,7 +4,7 @@
 
 Read the [online textbook](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/).
 
-This book is published in installments. Only the opening material is published initially. The full planned 25-chapter contents appears on the opening page.
+This book is published in installments. The preface and [Chapter 1: The Computer and Its Physical Components](Chapters/01-The-Computer-and-Its-Physical-Components/) are available. The full planned 25-chapter contents appears on the opening page.
 
 ## AI_Senior editorial standard
 
@@ -15,9 +15,9 @@ Use genuine, current, attributed screenshots and original diagrams. Date interfa
 ## Publication procedure
 
 1. Prepare each chapter outside the published book, with figures, references, exercises and tested code.
-2. Obtain explicit editorial approval from the author.
-3. Add the approved chapter in this directory and update the same contents page to link to the new material. Keep forthcoming sections unlinked.
+2. The author has authorized sequential chapter publication as each chapter is prepared and checked, with editorial corrections to follow as directed. If the author requests a pause or a separate approval gate, respect that instruction.
+3. Add the completed chapter in this directory and update the same contents page to link to the new material. Keep forthcoming sections unlinked.
 4. Check mobile and desktop readability, keyboard navigation, links, and code where applicable.
 5. Preserve previous chapter URLs and content unless a correction is approved.
 
-No unapproved chapter or draft should be published. The editorial plan is approximately 380–400 pages across 25 chapters, with appendices, glossary, bibliography and index.
+Publish only completed, checked chapters in the authorized sequence; do not publish incomplete drafts. The editorial plan is approximately 380–400 pages across 25 chapters, with appendices, glossary, bibliography and index.
