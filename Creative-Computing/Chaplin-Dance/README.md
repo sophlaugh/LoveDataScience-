@@ -3,6 +3,8 @@
 
 A reproducible 26-second computational interpretation of the bread-roll dance in Charlie Chaplin's original 1925 silent film *The Gold Rush*. The large picture is an ASCII luminance rendering of actual archival frames. The small television inset displays the same frame. The original piano accompaniment is a newly composed, programmatic score; no Instagram soundtrack or later Chaplin recording is embedded.
 
+**[Read the online lesson](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/) · [Open the illustrated PDF guide](LoveDataScience_The_Algorithm_of_a_Dance.pdf)**
+
 ## What this experiment demonstrates
 
 The movement is the input. The program decodes the same 624 frames at 24 frames per second into two parallel visual representations; the score uses measured frame-to-frame motion to select dynamic accents. It is a compact example of sampling, digital image processing, signal analysis, musical event scheduling, synthesis, and multimedia integration.
