@@ -83,15 +83,17 @@ class ApolloTests(unittest.TestCase):
                 self.assertGreaterEqual(budget,0)
                 self.assertEqual(sum(costs[j] for j in done)+budget+interrupts,100)
 
-    @unittest.expectedFailure
     def test_negative_interrupts_should_be_rejected(self):
         with self.assertRaises(ValueError): self.m.simulate(-1,'arrival')
 
-    @unittest.expectedFailure
     def test_over_capacity_interrupts_should_be_rejected(self):
         with self.assertRaises(ValueError): self.m.simulate(101,'priority')
 
-    @unittest.expectedFailure
+    def test_noninteger_interrupts_should_be_rejected(self):
+        for value in (True, 1.5, "15", None):
+            with self.subTest(value=value):
+                with self.assertRaises(ValueError): self.m.simulate(value,'arrival')
+
     def test_unknown_policy_should_be_rejected(self):
         with self.assertRaises(ValueError): self.m.simulate(0,'unknown')
 
@@ -141,11 +143,14 @@ class ChaplinTests(unittest.TestCase):
     def test_verifier_rejects_wrong_dimensions(self):
         with self.assertRaises(AssertionError): self._verify(np.full(1000,.2),width=720)
 
-    @unittest.expectedFailure
     def test_renderer_rejects_short_decoded_excerpt(self):
         # Two complete frames, but the contract requires 624. No archive is downloaded.
         with patch('subprocess.check_output',return_value=bytes(2*360*480)):
             with self.assertRaises(ValueError): runpy.run_path(str(CHAPLIN/'render.py'))
+
+    def test_renderer_rejects_incomplete_frame_bytes(self):
+        with patch('subprocess.check_output',return_value=bytes(360*480+1)):
+            with self.assertRaisesRegex(ValueError,'complete 480x360'): runpy.run_path(str(CHAPLIN/'render.py'))
 
     @unittest.skipUnless(all((CHAPLIN/name).is_file() for name in ('LoveDataScience_The_Algorithm_of_a_Dance_Original_Piano.mp4','LoveDataScience_The_Algorithm_of_a_Dance_QuickTime.mov')), 'Generated media not checked into Git; run build.py first')
     def test_actual_media(self):

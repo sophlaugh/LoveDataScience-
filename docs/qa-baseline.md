@@ -33,3 +33,7 @@ Expected failures represent known baseline gaps, not successful behavior. Fix th
 2. Isolate torus geometry from font and render setup, with portable paths and analytically validated derivatives.
 3. Document the build environment, media provenance, and accessibility acceptance criteria.
 4. Keep each existing Pages URL stable. Do not add generated videos or private research materials to this public repository.
+
+## Phase 2: focused validation corrections
+
+The follow-up branch adds explicit input-domain checks to the Apollo teaching model and validates the Chaplin decoded frame count and byte length before reshaping. It removes the four expected-failure markers and adds two additional rejection tests. Valid Apollo simulation results, torus rendering, all HTML and PDFs, published URLs, and media files remain unchanged. The original baseline above is retained for traceability. The media availability skip remains intentional.
