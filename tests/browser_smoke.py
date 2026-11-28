@@ -26,6 +26,9 @@ def main():
                                                 reduced_motion="reduce")
                         try:
                             page.goto(f"http://127.0.0.1:{server.server_port}/{path}")
+                            skip = page.locator(".skip-link")
+                            before = skip.bounding_box()
+                            assert before is not None and before["y"] + before["height"] <= 0, (path, width, "skip link visible before focus")
                             page.keyboard.press("Tab")
                             assert page.evaluate("document.activeElement.className") == "skip-link", path
                             assert page.locator(".skip-link").bounding_box()["y"] >= 0, path

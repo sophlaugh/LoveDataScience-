@@ -1,5 +1,9 @@
 """Baseline tests of existing lessons; never build or overwrite published media."""
 import hashlib
+import html
+import os
+import re
+import shutil
 import importlib.util
 import json
 from pathlib import Path
@@ -55,6 +59,30 @@ class TorusTests(unittest.TestCase):
         dx = -1.98*np.sin(3*self.t)*np.cos(2*self.t)-2*(1.62+.66*np.cos(3*self.t))*np.sin(2*self.t)
         dy = -1.98*np.sin(3*self.t)*np.sin(2*self.t)+2*(1.62+.66*np.cos(3*self.t))*np.cos(2*self.t)
         self.assertGreaterEqual(float(np.hypot(dx,dy).min()), 2*(1.62-.66)-1e-12)
+
+    def test_font_directory_override(self):
+        # A real alternate path with spaces, without a trailing separator.
+        with tempfile.TemporaryDirectory() as tmp:
+            font_dir = Path(tmp)/'fonts with spaces'
+            font_dir.mkdir()
+            for name in ('DejaVuSansMono.ttf', 'DejaVuSerif.ttf'):
+                shutil.copyfile(self.m.fontpath/name, font_dir/name)
+            with patch.dict(os.environ, {'LDS_FONT_DIR': str(font_dir)}):
+                portable = load_module('portable_torus', TORUS)
+                self.assertEqual(portable.fontpath, font_dir)
+                np.testing.assert_array_equal(np.asarray(portable.render(1.4)), np.asarray(self.m.render(1.4)))
+
+    def test_missing_font_has_actionable_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.dict(os.environ, {'LDS_FONT_DIR': tmp}):
+                with self.assertRaisesRegex(FileNotFoundError, 'DejaVuSansMono.ttf; set LDS_FONT_DIR'):
+                    load_module('missing_font_torus', TORUS)
+
+    def test_embedded_source_matches_download(self):
+        page = TORUS.with_name('index.html').read_text(encoding='utf-8')
+        match = re.search(r'<code id="python">(.*?)</code>', page, flags=re.S)
+        self.assertIsNotNone(match)
+        self.assertEqual(html.unescape(match.group(1)), TORUS.read_text(encoding='utf-8'))
 
     def test_preview_frame(self):
         im = self.m.render(1.4)

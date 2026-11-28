@@ -35,3 +35,21 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check keyboard navigation and responsive layout
         run: python tests/browser_smoke.py
+  portable-regression:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies and test font provider
+        run: python -m pip install -r Mathematics/Torus-Knot/requirements.txt matplotlib==3.10.8
+      - name: Use the DejaVu fonts bundled with the pinned test provider
+        run: python -c "import os, pathlib, matplotlib; p=pathlib.Path(matplotlib.get_data_path())/'fonts'/'ttf'; assert all((p/n).is_file() for n in ('DejaVuSansMono.ttf','DejaVuSerif.ttf','DejaVuSans.ttf','DejaVuSans-Bold.ttf')); open(os.environ['GITHUB_ENV'],'a',encoding='utf-8').write(f'LDS_FONT_DIR={p}\n')"
+      - name: Run regression tests with portable font paths
+        run: python -m unittest discover -s tests -v
