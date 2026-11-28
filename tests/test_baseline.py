@@ -159,16 +159,29 @@ class ChaplinTests(unittest.TestCase):
 
 class Page(HTMLParser):
     def __init__(self, path):
-        super().__init__(); self.ids=set(); self.links=[]
+        super().__init__(); self.ids=set(); self.links=[]; self.tags=[]
         self.feed(path.read_text(encoding='utf-8'))
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
+        self.tags.append((tag,a))
         if 'id' in a: self.ids.add(a['id'])
         for attr in ('href','src','poster'):
             if attr in a and a[attr]: self.links.append(a[attr])
 
 
 class PagesTests(unittest.TestCase):
+    def test_keyboard_bypass(self):
+        for page in ROOT.rglob('*.html'):
+            with self.subTest(page=str(page.relative_to(ROOT))):
+                tags = Page(page).tags
+                links = [attrs for tag, attrs in tags if tag == 'a']
+                self.assertEqual(links[0].get('href'), '#main-content')
+                self.assertEqual(links[0].get('class'), 'skip-link')
+                mains = [attrs for tag, attrs in tags if tag == 'main']
+                self.assertEqual(len(mains), 1)
+                self.assertEqual(mains[0].get('id'), 'main-content')
+                self.assertEqual(mains[0].get('tabindex'), '-1')
+
     def test_all_local_links_and_anchors(self):
         for page in ROOT.rglob('*.html'):
             if '.git' in page.parts: continue
