@@ -4,7 +4,7 @@
 
 Read the [online textbook](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/).
 
-This book is published in installments. The preface, [Chapter 1: The Computer and Its Physical Components](Chapters/01-The-Computer-and-Its-Physical-Components/), [Chapter 2: Operating Systems, Files and Folders](Chapters/02-Operating-Systems-Files-and-Folders/), and [Chapter 3: The Internet and Cloud Computing](Chapters/03-The-Internet-and-Cloud-Computing/) are available. The full planned 25-chapter contents appears on the opening page.
+The online textbook includes the preface, chapter readings and section links, organized in a single table of contents.
 
 ## AI_Senior editorial standard
 
@@ -16,7 +16,7 @@ Use genuine, current, attributed screenshots and original diagrams. Date interfa
 
 1. Prepare each chapter outside the published book, with figures, references, exercises and tested code.
 2. The author has authorized sequential chapter publication as each chapter is prepared and checked, with editorial corrections to follow as directed. If the author requests a pause or a separate approval gate, respect that instruction.
-3. Add the completed chapter in this directory and update the same contents page to link to the new material. Keep forthcoming sections unlinked.
+3. Add the completed chapter in this directory and link it from the existing contents. Preserve the chapter outline and keep unbuilt sections unlinked. Do not add publication-status labels, temporary chapter counts, or announcements of future availability.
 4. Check mobile and desktop readability, keyboard navigation, links, and code where applicable.
 5. Preserve previous chapter URLs and content unless a correction is approved.
 
