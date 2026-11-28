@@ -174,7 +174,10 @@ using the trained network, then compute
 For t>1 sample xₜ₋₁=μₜ+√β̃ₜ z, with fresh z~N(0,I) and
 β̃ₜ=βₜ(1−ᾱₜ₋₁)/(1−ᾱₜ). Use μ at the final step, without added noise.
 The initial normal is an approximation justified by small terminal ᾱ,
-not an exact reconstruction of each training example.
+not an exact reconstruction of each training example. The learned reverse
+transition is a DDPM-style Gaussian approximation with the displayed posterior
+variance conditioned on clean data; substituting the estimated noise does not
+make it the exact marginal reverse conditional or a calibrated uncertainty model.
 
 **Run:** python diffusion.py (3,500 updates), then python render.py
 (12,000 updates for the reference chart). The original points are never
