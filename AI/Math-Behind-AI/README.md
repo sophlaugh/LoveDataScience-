@@ -37,9 +37,11 @@ The renderer saves the reference chart and metrics into the ignored output/
 directory. Training seeds are fixed, but floating-point differences across
 BLAS implementations or architectures can produce different numerical results.
 For reduced run time on some systems, set OPENBLAS_NUM_THREADS=1 before Python.
-The optional [Jupyter workbook](workbook.ipynb) uses the same modules; install
-JupyterLab separately if desired (`python -m pip install jupyterlab`).
-Run it from this folder. Internet access is needed only to install packages.
+The optional [Jupyter workbook](workbook.ipynb) is an unexecuted student
+template using the same modules; install JupyterLab separately if desired
+(`python -m pip install jupyterlab`). Run it from this folder. Internet access
+is needed only to install packages. The CI notebook job executes a fresh copy
+using a Python 3 kernel; the committed template remains free of stale outputs.
 
 ## Curriculum and milestones
 
@@ -58,8 +60,16 @@ Run it from this folder. Internet access is needed only to install packages.
 ## Verification record
 
 The local reference run used NumPy 2.3.5 and Matplotlib 3.10.8.
-14 automated tests passed. The generated plots are intentionally derived from
-the executable implementations. See metrics.json for measured results.
+14 automated tests passed in the reference run. The generated plots are derived
+from the executable implementations. See metrics.json for measured results.
+CI also regenerates the metrics on three operating systems and checks them
+with `python verify_metrics.py`; these are seeded regression checks, not claims
+of bit-identical numerical output or independent model benchmarks. The tolerances
+are 0.5% relative (absolute floor 1e-8) for logistic/optimizer/decoder losses
+and 3% relative for diffusion batch MSE. Accuracy, sample counts, generation
+text and finiteness are checked exactly. The browser smoke job checks keyboard
+controls and responsive widths for all five labs at 390 and 1280 pixels.
+Hosted job conclusions must be checked before claiming that these checks passed.
 
 * Logistic regression: training BCE 0.6931 → 0.1255; 95% accuracy on 80 held-out
   points from the same synthetic distribution.
