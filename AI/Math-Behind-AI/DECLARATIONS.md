@@ -13,6 +13,9 @@ benchmark against production models, generalization claim for the decoder,
 or diffusion image-quality metric is claimed. The decoder's corpus is a
 repeating exercise, and its loss is measured on training-domain windows.
 Diffusion generation starts from new random noise, not the original points.
+Its DDPM-style reverse transition uses a learned noise estimate and a fixed
+posterior-variance formula; it approximates the reverse conditional rather than
+providing exact marginal reversal or calibrated uncertainty.
 Reference training losses are stochastic batch averages, not held-out scores.
 The reference chart shows the imperfect learned distribution, without
 post-processing points into a heart.
