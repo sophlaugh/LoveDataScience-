@@ -23,3 +23,7 @@ Score observable independent completion, completion with instruction clarificati
 ## Acceptance
 
 All necessary steps are stated, the original output is [16, 22, 9], changed output is [18, 26, 10], the plotted bars agree and the reader can explain the weighted sum. Corrections should address gaps in instructions, not the learner. Record dates and evidence after each session; do not fabricate data.
+
+## Technical dry run, 28 November 2026
+
+A clean Python 3.12.14 Linux virtual environment was created from the four practice files and the pinned requirements. Script execution printed quantity shape (3, 2), prices [5, 2], estimates [16, 22, 9] and mean 15.67; the PNG was generated and all three tests passed. Hosted Actions run [46208665179](https://github.com/sophlaugh/LoveDataScience-/actions/runs/46208665179) additionally passed the script and tests on Windows, macOS and Ubuntu and executed the prerequisite workbook. No human participant took this dry run.

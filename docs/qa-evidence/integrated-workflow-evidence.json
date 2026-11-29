@@ -1,0 +1,667 @@
+{
+  "candidate_commit": "2c189159be63801a880b6c04fbd35360c93af928",
+  "note": "Selected test log lines. Generated-media fixture messages excluded to avoid confusing mocks with real film verification. One optional real-media check skipped per baseline runner. Notebook execution confirmed by step records.",
+  "jobs": [
+    {
+      "run": 46208665188,
+      "name": "browser-smoke",
+      "id": 141177145403,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Install browser test dependency",
+          "status": "success"
+        },
+        {
+          "name": "Check keyboard navigation and responsive layout",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:21.8327494Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 320px",
+        "2026-11-29T00:55:21.8328383Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 320px",
+        "2026-11-29T00:55:21.8328733Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 320px",
+        "2026-11-29T00:55:21.8329059Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 320px",
+        "2026-11-29T00:55:21.8329312Z PASS AI-for-Seniors/index.html at 320px",
+        "2026-11-29T00:55:21.8329494Z PASS AI/Math-Behind-AI/glossary.html at 320px",
+        "2026-11-29T00:55:21.8329688Z PASS AI/Math-Behind-AI/index.html at 320px",
+        "2026-11-29T00:55:21.8329890Z PASS AI/Math-Behind-AI/prerequisites/index.html at 320px",
+        "2026-11-29T00:55:21.8330115Z PASS Creative-Computing/Chaplin-Dance/index.html at 320px",
+        "2026-11-29T00:55:21.8330323Z PASS History/Apollo-Software/index.html at 320px",
+        "2026-11-29T00:55:21.8330516Z PASS Mathematics/Torus-Knot/index.html at 320px",
+        "2026-11-29T00:55:21.8330695Z PASS index.html at 320px",
+        "2026-11-29T00:55:21.8330950Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 375px",
+        "2026-11-29T00:55:21.8331314Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 375px",
+        "2026-11-29T00:55:21.8331649Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 375px",
+        "2026-11-29T00:55:21.8331975Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 375px",
+        "2026-11-29T00:55:21.8332224Z PASS AI-for-Seniors/index.html at 375px",
+        "2026-11-29T00:55:21.8332408Z PASS AI/Math-Behind-AI/glossary.html at 375px",
+        "2026-11-29T00:55:21.8332589Z PASS AI/Math-Behind-AI/index.html at 375px",
+        "2026-11-29T00:55:21.8332787Z PASS AI/Math-Behind-AI/prerequisites/index.html at 375px",
+        "2026-11-29T00:55:21.8333008Z PASS Creative-Computing/Chaplin-Dance/index.html at 375px",
+        "2026-11-29T00:55:21.8333219Z PASS History/Apollo-Software/index.html at 375px",
+        "2026-11-29T00:55:21.8333407Z PASS Mathematics/Torus-Knot/index.html at 375px",
+        "2026-11-29T00:55:21.8333587Z PASS index.html at 375px",
+        "2026-11-29T00:55:21.8333833Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 390px",
+        "2026-11-29T00:55:21.8334196Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 390px",
+        "2026-11-29T00:55:21.8334528Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 390px",
+        "2026-11-29T00:55:21.8334850Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 390px",
+        "2026-11-29T00:55:21.8335093Z PASS AI-for-Seniors/index.html at 390px",
+        "2026-11-29T00:55:21.8335395Z PASS AI/Math-Behind-AI/glossary.html at 390px",
+        "2026-11-29T00:55:21.8335578Z PASS AI/Math-Behind-AI/index.html at 390px",
+        "2026-11-29T00:55:21.8335769Z PASS AI/Math-Behind-AI/prerequisites/index.html at 390px",
+        "2026-11-29T00:55:21.8335985Z PASS Creative-Computing/Chaplin-Dance/index.html at 390px",
+        "2026-11-29T00:55:21.8336199Z PASS History/Apollo-Software/index.html at 390px",
+        "2026-11-29T00:55:21.8336388Z PASS Mathematics/Torus-Knot/index.html at 390px",
+        "2026-11-29T00:55:21.8336729Z PASS index.html at 390px",
+        "2026-11-29T00:55:21.8336972Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 430px",
+        "2026-11-29T00:55:21.8337325Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 430px",
+        "2026-11-29T00:55:21.8337656Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 430px",
+        "2026-11-29T00:55:21.8337974Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 430px",
+        "2026-11-29T00:55:21.8338227Z PASS AI-for-Seniors/index.html at 430px",
+        "2026-11-29T00:55:21.8338407Z PASS AI/Math-Behind-AI/glossary.html at 430px",
+        "2026-11-29T00:55:21.8338588Z PASS AI/Math-Behind-AI/index.html at 430px",
+        "2026-11-29T00:55:21.8338783Z PASS AI/Math-Behind-AI/prerequisites/index.html at 430px",
+        "2026-11-29T00:55:21.8339003Z PASS Creative-Computing/Chaplin-Dance/index.html at 430px",
+        "2026-11-29T00:55:21.8339210Z PASS History/Apollo-Software/index.html at 430px",
+        "2026-11-29T00:55:21.8339495Z PASS Mathematics/Torus-Knot/index.html at 430px",
+        "2026-11-29T00:55:21.8339667Z PASS index.html at 430px",
+        "2026-11-29T00:55:21.8339908Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 768px",
+        "2026-11-29T00:55:21.8340258Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 768px",
+        "2026-11-29T00:55:21.8340593Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 768px",
+        "2026-11-29T00:55:21.8340911Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 768px",
+        "2026-11-29T00:55:21.8341159Z PASS AI-for-Seniors/index.html at 768px",
+        "2026-11-29T00:55:21.8341334Z PASS AI/Math-Behind-AI/glossary.html at 768px",
+        "2026-11-29T00:55:21.8341512Z PASS AI/Math-Behind-AI/index.html at 768px",
+        "2026-11-29T00:55:21.8341707Z PASS AI/Math-Behind-AI/prerequisites/index.html at 768px",
+        "2026-11-29T00:55:21.8341929Z PASS Creative-Computing/Chaplin-Dance/index.html at 768px",
+        "2026-11-29T00:55:21.8342133Z PASS History/Apollo-Software/index.html at 768px",
+        "2026-11-29T00:55:21.8342325Z PASS Mathematics/Torus-Knot/index.html at 768px",
+        "2026-11-29T00:55:21.8342530Z PASS index.html at 768px",
+        "2026-11-29T00:55:21.8342777Z PASS AI-for-Seniors/Chapters/01-The-Computer-and-Its-Physical-Components/index.html at 1280px",
+        "2026-11-29T00:55:21.8343143Z PASS AI-for-Seniors/Chapters/02-Operating-Systems-Files-and-Folders/index.html at 1280px",
+        "2026-11-29T00:55:21.8343484Z PASS AI-for-Seniors/Chapters/03-The-Internet-and-Cloud-Computing/index.html at 1280px",
+        "2026-11-29T00:55:21.8343812Z PASS AI-for-Seniors/Chapters/04-What-Is-Artificial-Intelligence/index.html at 1280px",
+        "2026-11-29T00:55:21.8344061Z PASS AI-for-Seniors/index.html at 1280px",
+        "2026-11-29T00:55:21.8344261Z PASS AI/Math-Behind-AI/glossary.html at 1280px",
+        "2026-11-29T00:55:21.8344592Z PASS AI/Math-Behind-AI/index.html at 1280px",
+        "2026-11-29T00:55:21.8344793Z PASS AI/Math-Behind-AI/prerequisites/index.html at 1280px",
+        "2026-11-29T00:55:21.8345021Z PASS Creative-Computing/Chaplin-Dance/index.html at 1280px",
+        "2026-11-29T00:55:21.8345238Z PASS History/Apollo-Software/index.html at 1280px",
+        "2026-11-29T00:55:21.8345432Z PASS Mathematics/Torus-Knot/index.html at 1280px",
+        "2026-11-29T00:55:21.8345608Z PASS index.html at 1280px"
+      ],
+      "log_available": true,
+      "length": 64066
+    },
+    {
+      "run": 46208665188,
+      "name": "baseline",
+      "id": 141177145553,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Install renderer fonts",
+          "status": "success"
+        },
+        {
+          "name": "Install pinned dependencies",
+          "status": "success"
+        },
+        {
+          "name": "Run regression tests",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:05.9991920Z test_arrival (test_baseline.ApolloTests.test_arrival) ... ok",
+        "2026-11-29T00:55:06.0021365Z test_budget_invariants_valid_domain (test_baseline.ApolloTests.test_budget_invariants_valid_domain) ... ok",
+        "2026-11-29T00:55:06.0050729Z test_negative_interrupts_should_be_rejected (test_baseline.ApolloTests.test_negative_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:06.0080560Z test_noninteger_interrupts_should_be_rejected (test_baseline.ApolloTests.test_noninteger_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:06.0100809Z test_over_capacity_interrupts_should_be_rejected (test_baseline.ApolloTests.test_over_capacity_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:06.0130929Z test_priority (test_baseline.ApolloTests.test_priority) ... ok",
+        "2026-11-29T00:55:06.0131621Z test_unknown_policy_should_be_rejected (test_baseline.ApolloTests.test_unknown_policy_should_be_rejected) ... ok",
+        "2026-11-29T00:55:06.0133015Z test_expected_frame_contract (test_baseline.ChaplinTests.test_expected_frame_contract) ... ok",
+        "2026-11-29T00:55:06.0133593Z test_hash_matches_reference_algorithm (test_baseline.ChaplinTests.test_hash_matches_reference_algorithm) ... ok",
+        "2026-11-29T00:55:06.0134183Z test_hash_mismatch_stops_before_ffmpeg (test_baseline.ChaplinTests.test_hash_mismatch_stops_before_ffmpeg) ... ok",
+        "2026-11-29T00:55:06.0136571Z test_missing_excerpt_stops_build (test_baseline.ChaplinTests.test_missing_excerpt_stops_build) ... ok",
+        "2026-11-29T00:55:06.2551290Z test_renderer_rejects_incomplete_frame_bytes (test_baseline.ChaplinTests.test_renderer_rejects_incomplete_frame_bytes) ... ok",
+        "2026-11-29T00:55:06.2575391Z test_renderer_rejects_short_decoded_excerpt (test_baseline.ChaplinTests.test_renderer_rejects_short_decoded_excerpt) ... ok",
+        "2026-11-29T00:55:06.2584852Z test_verifier_accepts_valid_mocked_streams (test_baseline.ChaplinTests.test_verifier_accepts_valid_mocked_streams) ... ok",
+        "2026-11-29T00:55:06.2594652Z test_verifier_rejects_silence (test_baseline.ChaplinTests.test_verifier_rejects_silence) ... ok",
+        "2026-11-29T00:55:06.2601182Z test_verifier_rejects_wrong_dimensions (test_baseline.ChaplinTests.test_verifier_rejects_wrong_dimensions) ... ok",
+        "2026-11-29T00:55:06.9809691Z test_all_local_links_and_anchors (test_baseline.PagesTests.test_all_local_links_and_anchors) ... ok",
+        "2026-11-29T00:55:07.0091586Z test_keyboard_bypass (test_baseline.PagesTests.test_keyboard_bypass) ... ok",
+        "2026-11-29T00:55:07.1285315Z test_closure (test_baseline.TorusTests.test_closure) ... ok",
+        "2026-11-29T00:55:07.1286060Z test_embedded_source_matches_download (test_baseline.TorusTests.test_embedded_source_matches_download) ... ok",
+        "2026-11-29T00:55:07.3692199Z test_font_directory_override (test_baseline.TorusTests.test_font_directory_override) ... ok",
+        "2026-11-29T00:55:07.3721503Z test_frame_is_orthonormal (test_baseline.TorusTests.test_frame_is_orthonormal) ... ok",
+        "2026-11-29T00:55:07.3724280Z test_horizontal_tangent_bound (test_baseline.TorusTests.test_horizontal_tangent_bound) ... ok",
+        "2026-11-29T00:55:07.4270559Z test_missing_font_has_actionable_error (test_baseline.TorusTests.test_missing_font_has_actionable_error) ... ok",
+        "2026-11-29T00:55:07.4275294Z test_periodicity_vectorized (test_baseline.TorusTests.test_periodicity_vectorized) ... ok",
+        "2026-11-29T00:55:07.5192468Z test_preview_frame (test_baseline.TorusTests.test_preview_frame) ... ok",
+        "2026-11-29T00:55:07.5195388Z test_torus_surface_equation (test_baseline.TorusTests.test_torus_surface_equation) ... ok",
+        "2026-11-29T00:55:07.5211866Z Ran 28 tests in 1.523s",
+        "2026-11-29T00:55:07.5212445Z OK (skipped=1)"
+      ],
+      "log_available": true,
+      "length": 23300
+    },
+    {
+      "run": 46208665188,
+      "name": "portable-regression (macos-latest)",
+      "id": 141177145602,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Install pinned dependencies and test font provider",
+          "status": "success"
+        },
+        {
+          "name": "Use the DejaVu fonts bundled with the pinned test provider",
+          "status": "success"
+        },
+        {
+          "name": "Run regression tests with portable font paths",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:54:57.2273930Z test_arrival (test_baseline.ApolloTests.test_arrival) ... ok",
+        "2026-11-29T00:54:57.2280220Z test_budget_invariants_valid_domain (test_baseline.ApolloTests.test_budget_invariants_valid_domain) ... ok",
+        "2026-11-29T00:54:57.2281530Z test_negative_interrupts_should_be_rejected (test_baseline.ApolloTests.test_negative_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:54:57.2282180Z test_noninteger_interrupts_should_be_rejected (test_baseline.ApolloTests.test_noninteger_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:54:57.2282940Z test_over_capacity_interrupts_should_be_rejected (test_baseline.ApolloTests.test_over_capacity_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:54:57.2283470Z test_priority (test_baseline.ApolloTests.test_priority) ... ok",
+        "2026-11-29T00:54:57.2283900Z test_unknown_policy_should_be_rejected (test_baseline.ApolloTests.test_unknown_policy_should_be_rejected) ... ok",
+        "2026-11-29T00:54:57.2289130Z test_expected_frame_contract (test_baseline.ChaplinTests.test_expected_frame_contract) ... ok",
+        "2026-11-29T00:54:57.2293610Z test_hash_matches_reference_algorithm (test_baseline.ChaplinTests.test_hash_matches_reference_algorithm) ... ok",
+        "2026-11-29T00:54:57.2300310Z test_hash_mismatch_stops_before_ffmpeg (test_baseline.ChaplinTests.test_hash_mismatch_stops_before_ffmpeg) ... ok",
+        "2026-11-29T00:54:57.2308970Z test_missing_excerpt_stops_build (test_baseline.ChaplinTests.test_missing_excerpt_stops_build) ... ok",
+        "2026-11-29T00:54:57.2446080Z test_renderer_rejects_incomplete_frame_bytes (test_baseline.ChaplinTests.test_renderer_rejects_incomplete_frame_bytes) ... ok",
+        "2026-11-29T00:54:57.2461150Z test_renderer_rejects_short_decoded_excerpt (test_baseline.ChaplinTests.test_renderer_rejects_short_decoded_excerpt) ... ok",
+        "2026-11-29T00:54:57.2468160Z test_verifier_accepts_valid_mocked_streams (test_baseline.ChaplinTests.test_verifier_accepts_valid_mocked_streams) ... ok",
+        "2026-11-29T00:54:57.2473660Z test_verifier_rejects_silence (test_baseline.ChaplinTests.test_verifier_rejects_silence) ... ok",
+        "2026-11-29T00:54:57.2478120Z test_verifier_rejects_wrong_dimensions (test_baseline.ChaplinTests.test_verifier_rejects_wrong_dimensions) ... ok",
+        "2026-11-29T00:54:57.7826560Z test_all_local_links_and_anchors (test_baseline.PagesTests.test_all_local_links_and_anchors) ... ok",
+        "2026-11-29T00:54:57.8037710Z test_keyboard_bypass (test_baseline.PagesTests.test_keyboard_bypass) ... ok",
+        "2026-11-29T00:54:57.8767440Z test_closure (test_baseline.TorusTests.test_closure) ... ok",
+        "2026-11-29T00:54:57.8768960Z test_embedded_source_matches_download (test_baseline.TorusTests.test_embedded_source_matches_download) ... ok",
+        "2026-11-29T00:54:58.0914480Z test_font_directory_override (test_baseline.TorusTests.test_font_directory_override) ... ok",
+        "2026-11-29T00:54:58.0948300Z test_frame_is_orthonormal (test_baseline.TorusTests.test_frame_is_orthonormal) ... ok",
+        "2026-11-29T00:54:58.0950400Z test_horizontal_tangent_bound (test_baseline.TorusTests.test_horizontal_tangent_bound) ... ok",
+        "2026-11-29T00:54:58.1438510Z test_missing_font_has_actionable_error (test_baseline.TorusTests.test_missing_font_has_actionable_error) ... ok",
+        "2026-11-29T00:54:58.1442940Z test_periodicity_vectorized (test_baseline.TorusTests.test_periodicity_vectorized) ... ok",
+        "2026-11-29T00:54:58.2214190Z test_preview_frame (test_baseline.TorusTests.test_preview_frame) ... ok",
+        "2026-11-29T00:54:58.2218730Z test_torus_surface_equation (test_baseline.TorusTests.test_torus_surface_equation) ... ok",
+        "2026-11-29T00:54:58.2219710Z Ran 28 tests in 0.995s",
+        "2026-11-29T00:54:58.2219890Z OK (skipped=1)"
+      ],
+      "log_available": true,
+      "length": 23101
+    },
+    {
+      "run": 46208665188,
+      "name": "portable-regression (windows-latest)",
+      "id": 141177145618,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Install pinned dependencies and test font provider",
+          "status": "success"
+        },
+        {
+          "name": "Use the DejaVu fonts bundled with the pinned test provider",
+          "status": "success"
+        },
+        {
+          "name": "Run regression tests with portable font paths",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:26.9489834Z test_arrival (test_baseline.ApolloTests.test_arrival) ... ok",
+        "2026-11-29T00:55:26.9499370Z test_budget_invariants_valid_domain (test_baseline.ApolloTests.test_budget_invariants_valid_domain) ... ok",
+        "2026-11-29T00:55:26.9500027Z test_negative_interrupts_should_be_rejected (test_baseline.ApolloTests.test_negative_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:26.9501075Z test_noninteger_interrupts_should_be_rejected (test_baseline.ApolloTests.test_noninteger_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:26.9501976Z test_over_capacity_interrupts_should_be_rejected (test_baseline.ApolloTests.test_over_capacity_interrupts_should_be_rejected) ... ok",
+        "2026-11-29T00:55:26.9502476Z test_priority (test_baseline.ApolloTests.test_priority) ... ok",
+        "2026-11-29T00:55:26.9502911Z test_unknown_policy_should_be_rejected (test_baseline.ApolloTests.test_unknown_policy_should_be_rejected) ... ok",
+        "2026-11-29T00:55:26.9519562Z test_expected_frame_contract (test_baseline.ChaplinTests.test_expected_frame_contract) ... ok",
+        "2026-11-29T00:55:26.9544668Z test_hash_matches_reference_algorithm (test_baseline.ChaplinTests.test_hash_matches_reference_algorithm) ... ok",
+        "2026-11-29T00:55:26.9562881Z test_hash_mismatch_stops_before_ffmpeg (test_baseline.ChaplinTests.test_hash_mismatch_stops_before_ffmpeg) ... ok",
+        "2026-11-29T00:55:26.9571962Z test_missing_excerpt_stops_build (test_baseline.ChaplinTests.test_missing_excerpt_stops_build) ... ok",
+        "2026-11-29T00:55:27.0083612Z test_renderer_rejects_incomplete_frame_bytes (test_baseline.ChaplinTests.test_renderer_rejects_incomplete_frame_bytes) ... ok",
+        "2026-11-29T00:55:27.0115680Z test_renderer_rejects_short_decoded_excerpt (test_baseline.ChaplinTests.test_renderer_rejects_short_decoded_excerpt) ... ok",
+        "2026-11-29T00:55:27.0131779Z test_verifier_accepts_valid_mocked_streams (test_baseline.ChaplinTests.test_verifier_accepts_valid_mocked_streams) ... ok",
+        "2026-11-29T00:55:27.0144461Z test_verifier_rejects_silence (test_baseline.ChaplinTests.test_verifier_rejects_silence) ... ok",
+        "2026-11-29T00:55:27.0154786Z test_verifier_rejects_wrong_dimensions (test_baseline.ChaplinTests.test_verifier_rejects_wrong_dimensions) ... ok",
+        "2026-11-29T00:55:27.9447549Z test_all_local_links_and_anchors (test_baseline.PagesTests.test_all_local_links_and_anchors) ... ok",
+        "2026-11-29T00:55:27.9824008Z test_keyboard_bypass (test_baseline.PagesTests.test_keyboard_bypass) ... ok",
+        "2026-11-29T00:55:28.1620242Z test_closure (test_baseline.TorusTests.test_closure) ... ok",
+        "2026-11-29T00:55:28.1626004Z test_embedded_source_matches_download (test_baseline.TorusTests.test_embedded_source_matches_download) ... ok",
+        "2026-11-29T00:55:28.5791838Z test_font_directory_override (test_baseline.TorusTests.test_font_directory_override) ... ok",
+        "2026-11-29T00:55:28.5825685Z test_frame_is_orthonormal (test_baseline.TorusTests.test_frame_is_orthonormal) ... ok",
+        "2026-11-29T00:55:28.5830827Z test_horizontal_tangent_bound (test_baseline.TorusTests.test_horizontal_tangent_bound) ... ok",
+        "2026-11-29T00:55:28.6929417Z test_missing_font_has_actionable_error (test_baseline.TorusTests.test_missing_font_has_actionable_error) ... ok",
+        "2026-11-29T00:55:28.6935191Z test_periodicity_vectorized (test_baseline.TorusTests.test_periodicity_vectorized) ... ok",
+        "2026-11-29T00:55:28.8472760Z test_preview_frame (test_baseline.TorusTests.test_preview_frame) ... ok",
+        "2026-11-29T00:55:28.8477918Z test_torus_surface_equation (test_baseline.TorusTests.test_torus_surface_equation) ... ok",
+        "2026-11-29T00:55:28.8478833Z Ran 28 tests in 1.900s",
+        "2026-11-29T00:55:28.8479336Z OK (skipped=1)"
+      ],
+      "log_available": true,
+      "length": 23281
+    },
+    {
+      "run": 46208665179,
+      "name": "learning-experience",
+      "id": 141177145457,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt nbconvert==7.16.6 ipykernel==6.29.5 playwright==1.62.0",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m ipykernel install --user --name python3",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=180 --ExecutePreprocessor.kernel_name=python3 --output-dir=output --output=workbook.executed.ipynb workbook.ipynb",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=180 --ExecutePreprocessor.kernel_name=python3 --output-dir=output --output=prerequisites.executed.ipynb prerequisites/workbook.ipynb",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m playwright install --with-deps chromium",
+          "status": "success"
+        },
+        {
+          "name": "Run python browser_smoke.py",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:39.3621359Z All five labs and keyboard navigation passed at 390px",
+        "2026-11-29T00:55:39.3622133Z All five labs and keyboard navigation passed at 1280px"
+      ],
+      "log_available": true,
+      "length": 61765
+    },
+    {
+      "run": 46208665179,
+      "name": "numerical-tests (macos-latest)",
+      "id": 141177145710,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest -v test_course",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest discover -s prerequisites -p \"test_first_project.py\" -v",
+          "status": "success"
+        },
+        {
+          "name": "Run python prerequisites/first_project.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python render.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python verify_metrics.py",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:01.5511480Z test_adam_first_step (test_course.CourseTests.test_adam_first_step) ... ok",
+        "2026-11-29T00:55:01.5513210Z test_autograd_exact (test_course.CourseTests.test_autograd_exact) ... ok",
+        "2026-11-29T00:55:01.5515060Z test_autograd_numeric (test_course.CourseTests.test_autograd_numeric) ... ok",
+        "2026-11-29T00:55:01.5717320Z test_causal_attention (test_course.CourseTests.test_causal_attention) ... ok",
+        "2026-11-29T00:55:01.5784990Z test_classifier_learns (test_course.CourseTests.test_classifier_learns) ... ok",
+        "2026-11-29T00:55:01.5814180Z test_decoder_gradient (test_course.CourseTests.test_decoder_gradient) ... ok",
+        "2026-11-29T00:55:01.6426100Z test_decoder_learns (test_course.CourseTests.test_decoder_learns) ... ok",
+        "2026-11-29T00:55:01.6427800Z test_diffusion_forward (test_course.CourseTests.test_diffusion_forward) ... ok",
+        "2026-11-29T00:55:01.6461050Z test_diffusion_gradients (test_course.CourseTests.test_diffusion_gradients) ... ok",
+        "2026-11-29T00:55:01.7604650Z test_diffusion_training_and_sampling (test_course.CourseTests.test_diffusion_training_and_sampling) ... ok",
+        "2026-11-29T00:55:01.7611150Z test_logistic_gradient (test_course.CourseTests.test_logistic_gradient) ... ok",
+        "2026-11-29T00:55:01.7625020Z test_optimizers (test_course.CourseTests.test_optimizers) ... ok",
+        "2026-11-29T00:55:01.7626540Z test_shared_graph (test_course.CourseTests.test_shared_graph) ... ok",
+        "2026-11-29T00:55:01.7627710Z test_sigmoid_extremes (test_course.CourseTests.test_sigmoid_extremes) ... ok",
+        "2026-11-29T00:55:01.7630040Z Ran 14 tests in 0.265s",
+        "2026-11-29T00:55:01.7630730Z OK",
+        "2026-11-29T00:55:18.9373160Z test_manual_equivalence (test_first_project.FirstProjectTests.test_manual_equivalence) ... ok",
+        "2026-11-29T00:55:18.9374730Z test_mean (test_first_project.FirstProjectTests.test_mean) ... ok",
+        "2026-11-29T00:55:18.9375520Z test_shape_and_costs (test_first_project.FirstProjectTests.test_shape_and_costs) ... ok",
+        "2026-11-29T00:55:18.9394280Z Ran 3 tests in 0.020s",
+        "2026-11-29T00:55:18.9395720Z OK",
+        "2026-11-29T00:55:19.4269290Z Estimated costs: [16, 22, 9]",
+        "2026-11-29T00:55:19.4269690Z Mean estimate: 15.67",
+        "2026-11-29T00:55:23.9575650Z Regenerated metrics match the documented reference tolerances."
+      ],
+      "log_available": true,
+      "length": 25411
+    },
+    {
+      "run": 46208665179,
+      "name": "numerical-tests (ubuntu-latest)",
+      "id": 141177145722,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest -v test_course",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest discover -s prerequisites -p \"test_first_project.py\" -v",
+          "status": "success"
+        },
+        {
+          "name": "Run python prerequisites/first_project.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python render.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python verify_metrics.py",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:04.0639877Z test_adam_first_step (test_course.CourseTests.test_adam_first_step) ... ok",
+        "2026-11-29T00:55:04.0641119Z test_autograd_exact (test_course.CourseTests.test_autograd_exact) ... ok",
+        "2026-11-29T00:55:04.0641798Z test_autograd_numeric (test_course.CourseTests.test_autograd_numeric) ... ok",
+        "2026-11-29T00:55:04.0977418Z test_causal_attention (test_course.CourseTests.test_causal_attention) ... ok",
+        "2026-11-29T00:55:04.1045520Z test_classifier_learns (test_course.CourseTests.test_classifier_learns) ... ok",
+        "2026-11-29T00:55:04.1078981Z test_decoder_gradient (test_course.CourseTests.test_decoder_gradient) ... ok",
+        "2026-11-29T00:55:04.1713492Z test_decoder_learns (test_course.CourseTests.test_decoder_learns) ... ok",
+        "2026-11-29T00:55:04.1717106Z test_diffusion_forward (test_course.CourseTests.test_diffusion_forward) ... ok",
+        "2026-11-29T00:55:04.1726358Z test_diffusion_gradients (test_course.CourseTests.test_diffusion_gradients) ... ok",
+        "2026-11-29T00:55:04.2833984Z test_diffusion_training_and_sampling (test_course.CourseTests.test_diffusion_training_and_sampling) ... ok",
+        "2026-11-29T00:55:04.2837909Z test_logistic_gradient (test_course.CourseTests.test_logistic_gradient) ... ok",
+        "2026-11-29T00:55:04.2853866Z test_optimizers (test_course.CourseTests.test_optimizers) ... ok",
+        "2026-11-29T00:55:04.2854601Z test_shared_graph (test_course.CourseTests.test_shared_graph) ... ok",
+        "2026-11-29T00:55:04.2856235Z test_sigmoid_extremes (test_course.CourseTests.test_sigmoid_extremes) ... ok",
+        "2026-11-29T00:55:04.2857397Z Ran 14 tests in 0.276s",
+        "2026-11-29T00:55:04.2857831Z OK",
+        "2026-11-29T00:55:06.7007497Z test_manual_equivalence (test_first_project.FirstProjectTests.test_manual_equivalence) ... ok",
+        "2026-11-29T00:55:06.7008237Z test_mean (test_first_project.FirstProjectTests.test_mean) ... ok",
+        "2026-11-29T00:55:06.7008783Z test_shape_and_costs (test_first_project.FirstProjectTests.test_shape_and_costs) ... ok",
+        "2026-11-29T00:55:06.7009517Z Ran 3 tests in 0.011s",
+        "2026-11-29T00:55:06.7009711Z OK",
+        "2026-11-29T00:55:07.1548399Z Estimated costs: [16, 22, 9]",
+        "2026-11-29T00:55:07.1548706Z Mean estimate: 15.67",
+        "2026-11-29T00:55:12.1730788Z Regenerated metrics match the documented reference tolerances."
+      ],
+      "log_available": true,
+      "length": 26470
+    },
+    {
+      "run": 46208665179,
+      "name": "numerical-tests (windows-latest)",
+      "id": 141177145730,
+      "status": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest -v test_course",
+          "status": "success"
+        },
+        {
+          "name": "Run python -m unittest discover -s prerequisites -p \"test_first_project.py\" -v",
+          "status": "success"
+        },
+        {
+          "name": "Run python prerequisites/first_project.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python render.py",
+          "status": "success"
+        },
+        {
+          "name": "Run python verify_metrics.py",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "success"
+        }
+      ],
+      "log_excerpt": [
+        "2026-11-29T00:55:19.7728394Z test_adam_first_step (test_course.CourseTests.test_adam_first_step) ... ok",
+        "2026-11-29T00:55:19.7729493Z test_autograd_exact (test_course.CourseTests.test_autograd_exact) ... ok",
+        "2026-11-29T00:55:19.7731301Z test_autograd_numeric (test_course.CourseTests.test_autograd_numeric) ... ok",
+        "2026-11-29T00:55:19.8138905Z test_causal_attention (test_course.CourseTests.test_causal_attention) ... ok",
+        "2026-11-29T00:55:19.8259640Z test_classifier_learns (test_course.CourseTests.test_classifier_learns) ... ok",
+        "2026-11-29T00:55:19.8316191Z test_decoder_gradient (test_course.CourseTests.test_decoder_gradient) ... ok",
+        "2026-11-29T00:55:19.9450461Z test_decoder_learns (test_course.CourseTests.test_decoder_learns) ... ok",
+        "2026-11-29T00:55:19.9454577Z test_diffusion_forward (test_course.CourseTests.test_diffusion_forward) ... ok",
+        "2026-11-29T00:55:19.9471699Z test_diffusion_gradients (test_course.CourseTests.test_diffusion_gradients) ... ok",
+        "2026-11-29T00:55:20.1898197Z test_diffusion_training_and_sampling (test_course.CourseTests.test_diffusion_training_and_sampling) ... ok",
+        "2026-11-29T00:55:20.1904583Z test_logistic_gradient (test_course.CourseTests.test_logistic_gradient) ... ok",
+        "2026-11-29T00:55:20.1930309Z test_optimizers (test_course.CourseTests.test_optimizers) ... ok",
+        "2026-11-29T00:55:20.1930939Z test_shared_graph (test_course.CourseTests.test_shared_graph) ... ok",
+        "2026-11-29T00:55:20.1934428Z test_sigmoid_extremes (test_course.CourseTests.test_sigmoid_extremes) ... ok",
+        "2026-11-29T00:55:20.1935763Z Ran 14 tests in 0.534s",
+        "2026-11-29T00:55:20.1936089Z OK",
+        "2026-11-29T00:55:24.1389832Z test_manual_equivalence (test_first_project.FirstProjectTests.test_manual_equivalence) ... ok",
+        "2026-11-29T00:55:24.1391180Z test_mean (test_first_project.FirstProjectTests.test_mean) ... ok",
+        "2026-11-29T00:55:24.1392720Z test_shape_and_costs (test_first_project.FirstProjectTests.test_shape_and_costs) ... ok",
+        "2026-11-29T00:55:24.1394134Z Ran 3 tests in 0.058s",
+        "2026-11-29T00:55:24.1394452Z OK",
+        "2026-11-29T00:55:25.2433619Z Estimated costs: [16, 22, 9]",
+        "2026-11-29T00:55:25.2433856Z Mean estimate: 15.67",
+        "2026-11-29T00:55:36.8098956Z Regenerated metrics match the documented reference tolerances."
+      ],
+      "log_available": true,
+      "length": 25610
+    }
+  ]
+}

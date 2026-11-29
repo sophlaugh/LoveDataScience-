@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 from urllib.parse import urljoin, urlsplit, urldefrag, unquote
-from urllib.request import Request, urlopen
+from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,14 +26,28 @@ class Links(HTMLParser):
         self.links.update(d[k] for k in ("href", "src", "poster") if d.get(k))
 
 
+class PublicRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not (newurl.startswith("https://sophlaugh.github.io/LoveDataScience-/") or public_external(newurl)):
+            raise ValueError("Redirect target excluded from public audit")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
 def fetch(url):
     try:
-        with urlopen(Request(url, headers={"User-Agent":"LoveDataScience educational link audit/1.0"}), timeout=12) as r:
+        with build_opener(PublicRedirect()).open(Request(url, headers={"User-Agent":"LoveDataScience educational link audit/1.0"}), timeout=12) as r:
             payload = r.read(12 * 1024 * 1024)
             return str(r.status), r.geturl(), r.headers.get_content_type(), payload
     except Exception as error:
         return "unavailable", url, "", str(error).encode()
 
+
+def public_external(url):
+    # Never follow storage, sign-in, account, or token-bearing links.
+    part=urlsplit(url)
+    host=(part.hostname or '').lower()
+    return (not part.username and not part.password and not part.query
+            and (host in ("commons.wikimedia.org","upload.wikimedia.org","thumb.wikimedia.org","creativecommons.org","github.com","arxiv.org","www.python.org","docs.python.org","numpy.org","jupyterlab.readthedocs.io","www.computerhistory.org","timeline.intel.com","www.ibm.com","www.nasa.gov","www.sri.com","www.darpa.mil") or host.endswith(".nasa.gov"))
+            and not any(k in part.path.lower() for k in ('/login','/signin','/share/','/account/','/oauth/','/token/')))
 
 def main():
     args = argparse.ArgumentParser()
@@ -57,13 +71,15 @@ def main():
             if any(x.startswith(".") or x in ("output","docs") for x in rel.parts):
                 continue
             source = urljoin(base,rel.as_posix())
-            refs.update((source,urljoin(source,u)) for u in re.findall(r"\[[^\]]+\]\(([^\s)]+)\)",p.read_text(encoding="utf-8")))
-        targets = sorted({urldefrag(u)[0] for _,u in refs if urlsplit(u).scheme in ("http","https") and (not ns.internal_only or u.startswith(base))} - results.keys())
+            refs.update((source,urljoin(source,u)) for u in re.findall(r"\[[^\]]+\]\(((?:[^\s()]|\([^()]*\))+)\)",p.read_text(encoding="utf-8")))
+        targets = sorted({urldefrag(u)[0] for _,u in refs if urlsplit(u).scheme in ("http","https") and (u.startswith(base) or (not ns.internal_only and public_external(u)))} - results.keys())
         results.update(zip(targets,pool.map(fetch,targets)))
     rows=[]
     for source,u in sorted(refs | {(url,url) for url in pages}):
         target,anchor=urldefrag(u)
         if target not in results:
+            if urlsplit(target).scheme in ("http","https") and not target.startswith(base):
+                rows.append((source, (urlsplit(target).hostname or "external") + " [excluded]", "external","not checked","","External destination excluded from this public audit",""))
             continue
         status,final,typ,body=results[target]
         internal=target.startswith(base)
@@ -99,7 +115,8 @@ def main():
     bad=[r for r in rows if r[2]=="internal" and (not r[3].startswith("2") or r[5])]
     print(f"{len(rows)} references; {len(results)} distinct fetches; {len(bad)} internal findings")
     for row in bad: print(row[1],row[3],row[5])
-    print("External unavailable:",sum(r[2]=="external" and not r[3].startswith("2") for r in rows))
+    print("External unavailable:",sum(r[2]=="external" and r[3]=="unavailable" for r in rows))
+    print("External excluded:",sum(r[2]=="external" and r[3]=="not checked" for r in rows))
     if bad:
         raise SystemExit(1)
 

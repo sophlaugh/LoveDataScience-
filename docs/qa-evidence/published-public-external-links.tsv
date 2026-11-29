@@ -1,0 +1,91 @@
+target	status	content_type	finding	reference_count
+airc.nist.gov [excluded]	not checked		External destination excluded from this public audit	1
+csrc.nist.gov [excluded]	not checked		External destination excluded from this public audit	1
+devblogs.microsoft.com [excluded]	not checked		External destination excluded from this public audit	1
+developers.google.com [excluded]	not checked		External destination excluded from this public audit	3
+doi.org [excluded]	not checked		External destination excluded from this public audit	3
+drive.google.com [excluded]	not checked		External destination excluded from this public audit	1
+eol.jsc.nasa.gov [excluded]	not checked		External destination excluded from this public audit	1
+home.cern [excluded]	not checked		External destination excluded from this public audit	2
+home.dartmouth.edu [excluded]	not checked		External destination excluded from this public audit	1
+https://arxiv.org/abs/1412.6980	200	text/html		1
+https://arxiv.org/abs/1706.03762	200	text/html		1
+https://arxiv.org/abs/2006.11239	200	text/html		1
+https://commons.wikimedia.org/wiki/File:330-PSA-80-60_(USN_710739)_(20897323365).jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:ARPA_Network%2C_Logical_Map%2C_September_1973.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:AlanTuring1952.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:BBN_Interface_Message_Processor_CHM.agr.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:BRL61-IBM_305_RAMAC.jpeg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Bell_System_switchboard.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k%2C_1984_(all_about_Apple_onlus).jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:IBM_magnetic_core.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Ibm_pc_5150.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Intel_4004_open.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Old_computer_media.jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Punch_card_Fortran_Uni_Stuttgart_(5).jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Shakey_the_Robot_(developed_between_1966-1972_at_SRI_International)_-_Computer_History_Museum_(2007-11-10_23.16.01_by_Carlo_Nardone).jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:The_Gold_Rush_(1925).webm	200	text/html		2
+https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg	200	text/html		1
+https://commons.wikimedia.org/wiki/File:Xerox_Alto_(2371818292).jpg	200	text/html		1
+https://creativecommons.org/licenses/by-sa/2.0/	200	text/html		1
+https://creativecommons.org/licenses/by-sa/3.0/	200	text/html		2
+https://creativecommons.org/licenses/by-sa/4.0/	200	text/html		2
+https://creativecommons.org/licenses/by/2.0/	200	text/html		1
+https://creativecommons.org/licenses/by/3.0/	200	text/html		1
+https://creativecommons.org/licenses/by/4.0/	200	text/html		3
+https://creativecommons.org/publicdomain/zero/1.0/	200	text/html		1
+https://docs.python.org/3/license.html	200	text/html		1
+https://github.com/sophlaugh/LoveDataScience-	200	text/html		3
+https://github.com/sophlaugh/LoveDataScience-/blob/main/Creative-Computing/Chaplin-Dance/DECLARATIONS.md	unavailable		HTTP Error 503: Service Unavailable	1
+https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors	200	text/html		5
+https://github.com/sophlaugh/LoveDataScience-/tree/main/Creative-Computing/Chaplin-Dance	200	text/html		1
+https://github.com/sophlaugh/LoveDataScience-/tree/main/Mathematics/Torus-Knot	200	text/html		1
+https://science.nasa.gov/people/margaret-hamilton/	200	text/html		2
+https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg/960px-330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Old_computer_media.jpg/960px-Old_computer_media.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/960px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Two_women_operating_ENIAC_(full_resolution).jpg/960px-Two_women_operating_ENIAC_(full_resolution).jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Punch_card_Fortran_Uni_Stuttgart_%285%29.jpg/960px-Punch_card_Fortran_Uni_Stuttgart_%285%29.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/IBM_magnetic_core.jpg/960px-IBM_magnetic_core.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Shakey_the_Robot_%28developed_between_1966-1972_at_SRI_International%29_-_Computer_History_Museum_%282007-11-10_23.16.01_by_Carlo_Nardone%29.jpg/960px-Shakey_the_Robot_%28developed_between_1966-1972_at_SRI_International%29_-_Computer_History_Museum_%282007-11-10_23.16.01_by_Carlo_Nardone%29.jpg	200	image/jpeg		1
+https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ibm_pc_5150.jpg/960px-Ibm_pc_5150.jpg	200	image/jpeg		1
+https://timeline.intel.com/1971/the-first-programmable-microprocessor	200	text/html		1
+https://upload.wikimedia.org/wikipedia/commons/1/10/AlanTuring1952.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/1/1d/EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/2/21/Bell_System_switchboard.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/3/30/Intel_4004_open.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/3/3a/ARPA_Network%2C_Logical_Map%2C_September_1973.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/5/51/Front_of_server_racks_at_NERSC.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/7/79/ELIZA_conversation.png	200	image/png		1
+https://upload.wikimedia.org/wikipedia/commons/c/cb/Xerox_Alto_%282371818292%29.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/d/d2/BBN_Interface_Message_Processor_CHM.agr.jpg	200	image/jpeg		1
+https://upload.wikimedia.org/wikipedia/commons/d/d3/BRL61-IBM_305_RAMAC.jpeg	200	image/jpeg		1
+https://www.computerhistory.org/siliconengine/all-semiconductor-solid-circuit-is-demonstrated/	200	text/html		1
+https://www.computerhistory.org/tdih/may/17/	200	text/html		1
+https://www.computerhistory.org/timeline/computers/	200	text/html		2
+https://www.ibm.com/history/fortran	unavailable		HTTP Error 403: Forbidden	1
+https://www.ibm.com/history/ramac	unavailable		HTTP Error 403: Forbidden	1
+https://www.ibm.com/think/topics/hard-disk-drive-vs-solid-state-drive	unavailable		HTTP Error 403: Forbidden	1
+https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf	200	application/pdf		1
+https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html	200	text/html		1
+https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html	200	text/html		1
+https://www.sri.com/hoi/shakey-the-robot/	200	text/html		1
+ipcdn-web.apple.com [excluded]	not checked		External destination excluded from this public audit	2
+lh3.googleusercontent.com [excluded]	not checked		External destination excluded from this public audit	1
+nasa.gov [excluded]	not checked		External destination excluded from this public audit	2
+physics.nist.gov [excluded]	not checked		External destination excluded from this public audit	1
+support.apple.com [excluded]	not checked		External destination excluded from this public audit	9
+support.google.com [excluded]	not checked		External destination excluded from this public audit	5
+support.microsoft.com [excluded]	not checked		External destination excluded from this public audit	11
+www-formal.stanford.edu [excluded]	not checked		External destination excluded from this public audit	1
+www.cisa.gov [excluded]	not checked		External destination excluded from this public audit	1
+www.icann.org [excluded]	not checked		External destination excluded from this public audit	1
+www.instagram.com [excluded]	not checked		External destination excluded from this public audit	8
+www.intel.com [excluded]	not checked		External destination excluded from this public audit	2
+www.internetsociety.org [excluded]	not checked		External destination excluded from this public audit	1
+www.planetary.org [excluded]	not checked		External destination excluded from this public audit	1
