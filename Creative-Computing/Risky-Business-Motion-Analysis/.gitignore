@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.mp4
+*.mov
+*.wav
+*.aac
+mask_left.png
+mask_right.png
+flow_final_preview*.png
+optical_flow_execution_trace_final.txt
