@@ -1,0 +1,786 @@
+0001 >>> len(features)
+0
+0006 >>> len(vel)
+0
+0011 >>> np.linalg.norm(vel,axis=1).mean()
+346.94
+0016 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0021 >>> np.sqrt(np.mean(segment**2))
+0.05035
+0026 >>> vel.mean(axis=0)
+[192.56  -5.02]
+0031 >>> len(features)
+17
+0036 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65  0.  ]
+0041 >>> np.linalg.norm(vel,axis=1).mean()
+45.25
+0046 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0051 >>> np.sqrt(np.mean(segment**2))
+0.04470
+0056 >>> len(vel)
+0
+0061 >>> len(features)
+12
+0066 >>> ((p1-p0)*SCALE/dt)[0]
+[  0.   -42.67]
+0071 >>> len(vel)
+0.00
+0076 >>> np.degrees(np.arctan2(-vy,vx))
+90.00
+0081 >>> np.sqrt(np.mean(segment**2))
+0.06865
+0086 >>> vel.mean(axis=0)
+[-50.36   6.56]
+0091 >>> len(features)
+17
+0096 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29   0.  ]
+0101 >>> np.linalg.norm(vel,axis=1).mean()
+157.07
+0106 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0111 >>> np.sqrt(np.mean(segment**2))
+0.04936
+0116 >>> vel.mean(axis=0)
+[-113.48    8.53]
+0121 >>> len(features)
+17
+0126 >>> ((p1-p0)*SCALE/dt)[0]
+[ 43.65 170.67]
+0131 >>> np.linalg.norm(vel,axis=1).mean()
+180.74
+0136 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0141 >>> np.sqrt(np.mean(segment**2))
+0.05327
+0146 >>> vel.mean(axis=0)
+[-7.7  10.04]
+0151 >>> len(features)
+13
+0156 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65 42.67]
+0161 >>> np.linalg.norm(vel,axis=1).mean()
+88.43
+0166 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0171 >>> np.sqrt(np.mean(segment**2))
+0.06352
+0176 >>> vel.mean(axis=0)
+[ 74.45 -37.65]
+0181 >>> len(features)
+17
+0186 >>> ((p1-p0)*SCALE/dt)[0]
+[ 43.65 170.67]
+0191 >>> np.linalg.norm(vel,axis=1).mean()
+73.73
+0196 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0201 >>> np.sqrt(np.mean(segment**2))
+0.18459
+0206 >>> vel.mean(axis=0)
+[61.62 35.14]
+0211 >>> len(features)
+16
+0216 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65   0.  ]
+0221 >>> np.linalg.norm(vel,axis=1).mean()
+83.76
+0226 >>> np.degrees(np.arctan2(-vy,vx))
+-90.00
+0231 >>> np.sqrt(np.mean(segment**2))
+0.13175
+0236 >>> vel.mean(axis=0)
+[ 7.7  -2.51]
+0241 >>> len(features)
+17
+0246 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65  0.  ]
+0251 >>> np.linalg.norm(vel,axis=1).mean()
+88.80
+0256 >>> np.degrees(np.arctan2(-vy,vx))
+90.00
+0261 >>> np.sqrt(np.mean(segment**2))
+0.18615
+0266 >>> vel.mean(axis=0)
+[ 6.24 -6.1 ]
+0271 >>> len(features)
+7
+0276 >>> ((p1-p0)*SCALE/dt)[0]
+[ 0.   42.67]
+0281 >>> np.linalg.norm(vel,axis=1).mean()
+48.79
+0286 >>> np.degrees(np.arctan2(-vy,vx))
+117.09
+0291 >>> np.sqrt(np.mean(segment**2))
+0.13050
+0296 >>> vel.mean(axis=0)
+[19.4   4.74]
+0301 >>> len(features)
+8
+0306 >>> ((p1-p0)*SCALE/dt)[0]
+[87.29 85.33]
+0311 >>> np.linalg.norm(vel,axis=1).mean()
+57.05
+0316 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0321 >>> np.sqrt(np.mean(segment**2))
+0.22624
+0326 >>> vel.mean(axis=0)
+[-19.4    9.48]
+0331 >>> len(features)
+10
+0336 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65  42.67]
+0341 >>> np.linalg.norm(vel,axis=1).mean()
+47.75
+0346 >>> np.degrees(np.arctan2(-vy,vx))
+-161.95
+0351 >>> np.sqrt(np.mean(segment**2))
+0.08923
+0356 >>> vel.mean(axis=0)
+[34.92  0.  ]
+0361 >>> len(features)
+17
+0366 >>> ((p1-p0)*SCALE/dt)[0]
+[130.94   0.  ]
+0371 >>> np.linalg.norm(vel,axis=1).mean()
+59.47
+0376 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0381 >>> np.sqrt(np.mean(segment**2))
+0.06920
+0386 >>> vel.mean(axis=0)
+[-35.71  34.91]
+0391 >>> len(features)
+8
+0396 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29   0.  ]
+0401 >>> np.linalg.norm(vel,axis=1).mean()
+97.57
+0406 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0411 >>> np.sqrt(np.mean(segment**2))
+0.08407
+0416 >>> vel.mean(axis=0)
+[ 48.78 -30.12]
+0421 >>> len(features)
+17
+0426 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65 42.67]
+0431 >>> np.linalg.norm(vel,axis=1).mean()
+88.66
+0436 >>> np.degrees(np.arctan2(-vy,vx))
+-146.91
+0441 >>> np.sqrt(np.mean(segment**2))
+0.23533
+0446 >>> vel.mean(axis=0)
+[ 0.   -7.11]
+0451 >>> len(features)
+17
+0456 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65 170.67]
+0461 >>> np.linalg.norm(vel,axis=1).mean()
+84.43
+0466 >>> np.degrees(np.arctan2(-vy,vx))
+18.05
+0471 >>> np.sqrt(np.mean(segment**2))
+0.24556
+0476 >>> vel.mean(axis=0)
+[ 5.13 -2.51]
+0481 >>> len(features)
+17
+0486 >>> ((p1-p0)*SCALE/dt)[0]
+[-130.94  341.33]
+0491 >>> np.linalg.norm(vel,axis=1).mean()
+172.66
+0496 >>> np.degrees(np.arctan2(-vy,vx))
+-71.17
+0501 >>> np.sqrt(np.mean(segment**2))
+0.12015
+0506 >>> vel.mean(axis=0)
+[   5.13 -143.06]
+0511 >>> len(features)
+17
+0516 >>> ((p1-p0)*SCALE/dt)[0]
+[174.58 341.33]
+0521 >>> np.linalg.norm(vel,axis=1).mean()
+230.21
+0526 >>> np.degrees(np.arctan2(-vy,vx))
+-149.61
+0531 >>> np.sqrt(np.mean(segment**2))
+0.17120
+0536 >>> vel.mean(axis=0)
+[-15.4  25.1]
+0541 >>> len(features)
+17
+0546 >>> ((p1-p0)*SCALE/dt)[0]
+[-174.58   42.67]
+0551 >>> np.linalg.norm(vel,axis=1).mean()
+273.17
+0556 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0561 >>> np.sqrt(np.mean(segment**2))
+0.06900
+0566 >>> vel.mean(axis=0)
+[ -2.57 -55.22]
+0571 >>> len(features)
+15
+0576 >>> ((p1-p0)*SCALE/dt)[0]
+[-218.23  -85.33]
+0581 >>> np.linalg.norm(vel,axis=1).mean()
+140.53
+0586 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0591 >>> np.sqrt(np.mean(segment**2))
+0.05103
+0596 >>> vel.mean(axis=0)
+[20.54 27.61]
+0601 >>> len(features)
+15
+0606 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65  0.  ]
+0611 >>> np.linalg.norm(vel,axis=1).mean()
+61.85
+0616 >>> np.degrees(np.arctan2(-vy,vx))
+135.65
+0621 >>> np.sqrt(np.mean(segment**2))
+0.05702
+0626 >>> vel.mean(axis=0)
+[-13.09  25.6 ]
+0631 >>> len(features)
+17
+0636 >>> ((p1-p0)*SCALE/dt)[0]
+[-174.58    0.  ]
+0641 >>> np.linalg.norm(vel,axis=1).mean()
+89.71
+0646 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0651 >>> np.sqrt(np.mean(segment**2))
+0.05701
+0656 >>> vel.mean(axis=0)
+[-51.35 -15.06]
+0661 >>> len(features)
+17
+0666 >>> ((p1-p0)*SCALE/dt)[0]
+[130.94 -85.33]
+0671 >>> np.linalg.norm(vel,axis=1).mean()
+108.09
+0676 >>> np.degrees(np.arctan2(-vy,vx))
+90.00
+0681 >>> np.sqrt(np.mean(segment**2))
+0.04553
+0686 >>> vel.mean(axis=0)
+[-40.29 -32.82]
+0691 >>> len(features)
+17
+0696 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29  85.33]
+0701 >>> np.linalg.norm(vel,axis=1).mean()
+83.16
+0706 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0711 >>> np.sqrt(np.mean(segment**2))
+0.20274
+0716 >>> vel.mean(axis=0)
+[-21.82  17.07]
+0721 >>> len(features)
+17
+0726 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65 42.67]
+0731 >>> np.linalg.norm(vel,axis=1).mean()
+44.60
+0736 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0741 >>> np.sqrt(np.mean(segment**2))
+0.10238
+0746 >>> vel.mean(axis=0)
+[-17.46 -31.29]
+0751 >>> len(features)
+17
+0756 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29  42.67]
+0761 >>> np.linalg.norm(vel,axis=1).mean()
+81.43
+0766 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+0771 >>> np.sqrt(np.mean(segment**2))
+0.14667
+0776 >>> vel.mean(axis=0)
+[ 28.24 -45.18]
+0781 >>> len(features)
+17
+0786 >>> ((p1-p0)*SCALE/dt)[0]
+[87.29  0.  ]
+0791 >>> np.linalg.norm(vel,axis=1).mean()
+128.34
+0796 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0801 >>> np.sqrt(np.mean(segment**2))
+0.05180
+0806 >>> vel.mean(axis=0)
+[-33.38  -5.02]
+0811 >>> len(features)
+17
+0816 >>> ((p1-p0)*SCALE/dt)[0]
+[87.29 42.67]
+0821 >>> np.linalg.norm(vel,axis=1).mean()
+118.11
+0826 >>> np.degrees(np.arctan2(-vy,vx))
+108.83
+0831 >>> np.sqrt(np.mean(segment**2))
+0.07388
+0836 >>> vel.mean(axis=0)
+[-79.59  47.69]
+0841 >>> len(features)
+15
+0846 >>> ((p1-p0)*SCALE/dt)[0]
+[-174.58 -298.67]
+0851 >>> np.linalg.norm(vel,axis=1).mean()
+187.12
+0856 >>> np.degrees(np.arctan2(-vy,vx))
+55.71
+0861 >>> np.sqrt(np.mean(segment**2))
+0.08394
+0866 >>> vel.mean(axis=0)
+[-25.67  27.61]
+0871 >>> len(features)
+17
+0876 >>> ((p1-p0)*SCALE/dt)[0]
+[-174.58    0.  ]
+0881 >>> np.linalg.norm(vel,axis=1).mean()
+101.83
+0886 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0891 >>> np.sqrt(np.mean(segment**2))
+0.18582
+0896 >>> vel.mean(axis=0)
+[ 59.05 -12.55]
+0901 >>> len(features)
+17
+0906 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65 85.33]
+0911 >>> np.linalg.norm(vel,axis=1).mean()
+113.11
+0916 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0921 >>> np.sqrt(np.mean(segment**2))
+0.18620
+0926 >>> vel.mean(axis=0)
+[ 23.11 -37.65]
+0931 >>> len(features)
+17
+0936 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65 -42.67]
+0941 >>> np.linalg.norm(vel,axis=1).mean()
+79.44
+0946 >>> np.degrees(np.arctan2(-vy,vx))
+44.35
+0951 >>> np.sqrt(np.mean(segment**2))
+0.18965
+0956 >>> vel.mean(axis=0)
+[23.81  7.76]
+0961 >>> len(features)
+17
+0966 >>> ((p1-p0)*SCALE/dt)[0]
+[43.65  0.  ]
+0971 >>> np.linalg.norm(vel,axis=1).mean()
+268.12
+0976 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+0981 >>> np.sqrt(np.mean(segment**2))
+0.12676
+0986 >>> vel.mean(axis=0)
+[-25.67 150.59]
+0991 >>> len(features)
+13
+0996 >>> ((p1-p0)*SCALE/dt)[0]
+[87.29 85.33]
+1001 >>> np.linalg.norm(vel,axis=1).mean()
+156.92
+1006 >>> np.degrees(np.arctan2(-vy,vx))
+-30.39
+1011 >>> np.sqrt(np.mean(segment**2))
+0.09104
+1016 >>> vel.mean(axis=0)
+[-48.78 -60.24]
+1021 >>> len(features)
+17
+1026 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29 -85.33]
+1031 >>> np.linalg.norm(vel,axis=1).mean()
+52.70
+1036 >>> np.degrees(np.arctan2(-vy,vx))
+90.00
+1041 >>> np.sqrt(np.mean(segment**2))
+0.09792
+1046 >>> vel.mean(axis=0)
+[30.81 32.63]
+1051 >>> len(features)
+11
+1056 >>> ((p1-p0)*SCALE/dt)[0]
+[130.94 170.67]
+1061 >>> np.linalg.norm(vel,axis=1).mean()
+321.93
+1066 >>> np.degrees(np.arctan2(-vy,vx))
+55.71
+1071 >>> np.sqrt(np.mean(segment**2))
+0.07106
+1076 >>> vel.mean(axis=0)
+[-12.84 -37.65]
+1081 >>> len(features)
+17
+1086 >>> ((p1-p0)*SCALE/dt)[0]
+[  87.29 -256.  ]
+1091 >>> np.linalg.norm(vel,axis=1).mean()
+243.63
+1096 >>> np.degrees(np.arctan2(-vy,vx))
+161.95
+1101 >>> np.sqrt(np.mean(segment**2))
+0.08356
+1106 >>> vel.mean(axis=0)
+[ -56.48 -195.76]
+1111 >>> len(features)
+17
+1116 >>> ((p1-p0)*SCALE/dt)[0]
+[130.94 -42.67]
+1121 >>> np.linalg.norm(vel,axis=1).mean()
+94.83
+1126 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+1131 >>> np.sqrt(np.mean(segment**2))
+0.16362
+1136 >>> vel.mean(axis=0)
+[-20.54 291.14]
+1141 >>> len(features)
+17
+1146 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29  42.67]
+1151 >>> np.linalg.norm(vel,axis=1).mean()
+221.35
+1156 >>> np.degrees(np.arctan2(-vy,vx))
+62.91
+1161 >>> np.sqrt(np.mean(segment**2))
+0.11386
+1166 >>> vel.mean(axis=0)
+[210.53 -70.27]
+1171 >>> len(features)
+17
+1176 >>> ((p1-p0)*SCALE/dt)[0]
+[305.52 -42.67]
+1181 >>> np.linalg.norm(vel,axis=1).mean()
+384.28
+1186 >>> np.degrees(np.arctan2(-vy,vx))
+-166.27
+1191 >>> np.sqrt(np.mean(segment**2))
+0.11286
+1196 >>> vel.mean(axis=0)
+[ 92.43 -85.33]
+1201 >>> len(features)
+17
+1206 >>> ((p1-p0)*SCALE/dt)[0]
+[218.23  85.33]
+1211 >>> np.linalg.norm(vel,axis=1).mean()
+274.01
+1216 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+1221 >>> np.sqrt(np.mean(segment**2))
+0.05606
+1226 >>> vel.mean(axis=0)
+[  7.7  -87.84]
+1231 >>> len(features)
+17
+1236 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65   0.  ]
+1241 >>> np.linalg.norm(vel,axis=1).mean()
+84.35
+1246 >>> np.degrees(np.arctan2(-vy,vx))
+-164.39
+1251 >>> np.sqrt(np.mean(segment**2))
+0.10908
+1256 >>> vel.mean(axis=0)
+[10.91 26.67]
+1261 >>> len(features)
+13
+1266 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65 298.67]
+1271 >>> np.linalg.norm(vel,axis=1).mean()
+269.25
+1276 >>> np.degrees(np.arctan2(-vy,vx))
+73.71
+1281 >>> np.sqrt(np.mean(segment**2))
+0.07416
+1286 >>> vel.mean(axis=0)
+[-69.32 -90.35]
+1291 >>> len(features)
+17
+1296 >>> ((p1-p0)*SCALE/dt)[0]
+[-261.88 -298.67]
+1301 >>> np.linalg.norm(vel,axis=1).mean()
+246.04
+1306 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+1311 >>> np.sqrt(np.mean(segment**2))
+0.13449
+1316 >>> vel.mean(axis=0)
+[-53.92  72.78]
+1321 >>> len(features)
+17
+1326 >>> ((p1-p0)*SCALE/dt)[0]
+[-218.23  -42.67]
+1331 >>> np.linalg.norm(vel,axis=1).mean()
+230.36
+1336 >>> np.degrees(np.arctan2(-vy,vx))
+-90.00
+1341 >>> np.sqrt(np.mean(segment**2))
+0.25348
+1346 >>> vel.mean(axis=0)
+[-87.29 100.39]
+1351 >>> len(features)
+17
+1356 >>> ((p1-p0)*SCALE/dt)[0]
+[ -43.65 -170.67]
+1361 >>> len(vel)
+0.00
+1366 >>> np.degrees(np.arctan2(-vy,vx))
+-104.35
+1371 >>> np.sqrt(np.mean(segment**2))
+0.07835
+1376 >>> vel.mean(axis=0)
+[-10.27 -70.27]
+1381 >>> len(features)
+17
+1386 >>> ((p1-p0)*SCALE/dt)[0]
+[-349.17  -85.33]
+1391 >>> np.linalg.norm(vel,axis=1).mean()
+307.24
+1396 >>> np.degrees(np.arctan2(-vy,vx))
+-135.65
+1401 >>> np.sqrt(np.mean(segment**2))
+0.08059
+1406 >>> vel.mean(axis=0)
+[-87.29  -9.85]
+1411 >>> len(features)
+14
+1416 >>> ((p1-p0)*SCALE/dt)[0]
+[305.52 213.33]
+1421 >>> np.linalg.norm(vel,axis=1).mean()
+113.19
+1426 >>> np.degrees(np.arctan2(-vy,vx))
+153.95
+1431 >>> np.sqrt(np.mean(segment**2))
+0.20327
+1436 >>> vel.mean(axis=0)
+[-51.35  17.57]
+1441 >>> len(features)
+8
+1446 >>> ((p1-p0)*SCALE/dt)[0]
+[261.88 170.67]
+1451 >>> np.linalg.norm(vel,axis=1).mean()
+198.55
+1456 >>> np.degrees(np.arctan2(-vy,vx))
+-0.00
+1461 >>> np.sqrt(np.mean(segment**2))
+0.06836
+1466 >>> vel.mean(axis=0)
+[ -15.4  -105.41]
+1471 >>> len(features)
+17
+1476 >>> ((p1-p0)*SCALE/dt)[0]
+[130.94 213.33]
+1481 >>> np.linalg.norm(vel,axis=1).mean()
+183.68
+1486 >>> np.degrees(np.arctan2(-vy,vx))
+-180.00
+1491 >>> np.sqrt(np.mean(segment**2))
+0.03496
+1496 >>> vel.mean(axis=0)
+[ 5.13 12.55]
+1501 >>> len(features)
+17
+1506 >>> ((p1-p0)*SCALE/dt)[0]
+[ -87.29 -128.  ]
+1511 >>> np.linalg.norm(vel,axis=1).mean()
+134.46
+1516 >>> np.degrees(np.arctan2(-vy,vx))
+-36.25
+1521 >>> np.sqrt(np.mean(segment**2))
+0.10467
+1526 >>> vel.mean(axis=0)
+[76.38 21.33]
+1531 >>> len(features)
+17
+1536 >>> ((p1-p0)*SCALE/dt)[0]
+[-87.29  85.33]
+1541 >>> np.linalg.norm(vel,axis=1).mean()
+180.58
+1546 >>> np.degrees(np.arctan2(-vy,vx))
+135.65
+1551 >>> np.sqrt(np.mean(segment**2))
+0.08938
+1556 >>> vel.mean(axis=0)
+[-59.05 170.67]
+1561 >>> len(features)
+17
+1566 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65  85.33]
+1571 >>> np.linalg.norm(vel,axis=1).mean()
+86.46
+1576 >>> np.degrees(np.arctan2(-vy,vx))
+153.95
+1581 >>> np.sqrt(np.mean(segment**2))
+0.09809
+1586 >>> vel.mean(axis=0)
+[ 30.81 -32.63]
+1591 >>> len(features)
+17
+1596 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65  42.67]
+1601 >>> np.linalg.norm(vel,axis=1).mean()
+83.64
+1606 >>> np.degrees(np.arctan2(-vy,vx))
+18.05
+1611 >>> np.sqrt(np.mean(segment**2))
+0.17234
+1616 >>> vel.mean(axis=0)
+[-10.27  65.25]
+1621 >>> len(features)
+17
+1626 >>> ((p1-p0)*SCALE/dt)[0]
+[-43.65   0.  ]
+1631 >>> np.linalg.norm(vel,axis=1).mean()
+113.83
+1636 >>> np.degrees(np.arctan2(-vy,vx))
+49.55
+1641 >>> np.sqrt(np.mean(segment**2))
+0.09734
+1646 >>> vel.mean(axis=0)
+[-10.27 -37.65]
+1651 >>> len(features)
+17
+1656 >>> ((p1-p0)*SCALE/dt)[0]
+[ 0.   42.67]
+1661 >>> np.linalg.norm(vel,axis=1).mean()
+91.51
+1666 >>> np.degrees(np.arctan2(-vy,vx))
+-21.36
+1671 >>> np.sqrt(np.mean(segment**2))
+0.08865
+1676 >>> vel.mean(axis=0)
+[-23.11 -77.8 ]
+1681 >>> len(features)
+17
+1686 >>> ((p1-p0)*SCALE/dt)[0]
+[ 130.94 -128.  ]
+1691 >>> np.linalg.norm(vel,axis=1).mean()
+304.24
+1696 >>> np.degrees(np.arctan2(-vy,vx))
+-90.00
+1701 >>> np.sqrt(np.mean(segment**2))
+0.09726
+1706 >>> vel.mean(axis=0)
+[  41.08 -135.53]
+1711 >>> len(features)
+0
+1716 >>> len(vel)
+0
+1721 >>> len(vel)
+0.00
+1726 >>> len(vel)
+0.00
+1731 >>> np.sqrt(np.mean(segment**2))
+0.23895
+1736 >>> len(vel)
+0
+1741 >>> len(features)
+0
+1746 >>> len(vel)
+0
+1751 >>> len(vel)
+0.00
+1756 >>> len(vel)
+0.00
+1761 >>> np.sqrt(np.mean(segment**2))
+0.13354
+1766 >>> len(vel)
+0
+1771 >>> len(features)
+0
+1776 >>> len(vel)
+0
+1781 >>> len(vel)
+0.00
+1786 >>> len(vel)
+0.00
+1791 >>> np.sqrt(np.mean(segment**2))
+0.08030
+1796 >>> len(vel)
+0
+1801 >>> len(features)
+0
+1806 >>> len(vel)
+0
+1811 >>> len(vel)
+0.00
+1816 >>> len(vel)
+0.00
+1821 >>> np.sqrt(np.mean(segment**2))
+0.06655
+1826 >>> len(vel)
+0
+1831 >>> len(features)
+0
+1836 >>> len(vel)
+0
+1841 >>> len(vel)
+0.00
+1846 >>> len(vel)
+0.00
+1851 >>> np.sqrt(np.mean(segment**2))
+0.81398
+1856 >>> len(vel)
+0
+1861 >>> len(features)
+0
+1866 >>> len(vel)
+0
+1871 >>> len(vel)
+0.00
+1876 >>> len(vel)
+0.00
+1881 >>> np.sqrt(np.mean(segment**2))
+0.00331
+1886 >>> len(vel)
+0
+1891 >>> len(features)
+0
+1896 >>> len(vel)
+0
+1901 >>> len(vel)
+0.00
+1906 >>> len(vel)
+0.00
+1911 >>> np.sqrt(np.mean(segment**2))
+0.00000
+1916 >>> len(vel)
+0
+1921 >>> len(features)
+0
+1926 >>> len(vel)
+0
+1931 >>> len(vel)
+0.00
+1936 >>> len(vel)
+0.00
+1941 >>> np.sqrt(np.mean(segment**2))
+0.00000
+1946 >>> len(vel)
+0
+1951 >>> len(features)
+0
+1956 >>> len(vel)
+0
+1961 >>> len(vel)
+0.00
