@@ -4,7 +4,7 @@ depth-ordered filaments and particles traveling on the same closed curve.
 Python + NumPy + Pillow + FFmpeg. No external media.
 """
 from pathlib import Path
-import math,sys,subprocess
+import math,os,sys,subprocess
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 P=Path(__file__).parent
@@ -13,8 +13,12 @@ S=1000
 FPS=30
 DURATION=18
 TAU=2*np.pi
-fontpath='/usr/share/fonts/truetype/dejavu/'
-def font(name,n): return ImageFont.truetype(fontpath+name+'.ttf',n)
+fontpath=Path(os.environ.get('LDS_FONT_DIR','/usr/share/fonts/truetype/dejavu')).expanduser()
+def font(name,n):
+    path=fontpath/(name+'.ttf')
+    if not path.is_file():
+        raise FileNotFoundError(f'DejaVu font missing: {path}; set LDS_FONT_DIR to the directory containing the TTF files.')
+    return ImageFont.truetype(str(path),n)
 def unit(a): return a/np.maximum(np.linalg.norm(a,axis=-1,keepdims=True),1e-9)
 def knot(t):
     R,r=1.62,.66
