@@ -10,3 +10,7 @@ Exploring mathematics, data science, AI and creative computing through reproduci
 - **[Risky Business: The Mathematics of Motion](Creative-Computing/Risky-Business-Motion-Analysis/)** — complete optical-flow Python renderer, technical walkthrough, recorded execution transcript and numerical tests.
 
 Follow [@lovedatascience on Instagram](https://www.instagram.com/lovedatascience/). Let's learn and create together! ❤️
+
+## License
+
+Code is released under the [MIT License](LICENSE). Guides, PDFs, artwork, music and film remain © 2026 Sophy M. Laughing unless a file says otherwise.
