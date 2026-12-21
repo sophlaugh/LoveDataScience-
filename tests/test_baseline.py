@@ -1,0 +1,181 @@
+"""Baseline tests of existing lessons; never build or overwrite published media."""
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import runpy
+import subprocess
+import sys
+import tempfile
+import unittest
+from html.parser import HTMLParser
+from unittest.mock import patch
+from urllib.parse import unquote, urlsplit
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]
+TORUS = ROOT / 'Mathematics/Torus-Knot/render.py'
+APOLLO = ROOT / 'History/Apollo-Software/priority_demo.py'
+CHAPLIN = ROOT / 'Creative-Computing/Chaplin-Dance'
+
+
+def load_module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+class TorusTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.m = load_module('torus_render', TORUS)
+        cls.t = np.linspace(0, 2*np.pi, 4097)
+
+    def test_closure(self):
+        np.testing.assert_allclose(self.m.knot(0), self.m.knot(2*np.pi), atol=1e-12)
+
+    def test_periodicity_vectorized(self):
+        np.testing.assert_allclose(self.m.knot(self.t), self.m.knot(self.t+2*np.pi), atol=1e-12)
+
+    def test_torus_surface_equation(self):
+        x,y,z = self.m.knot(self.t).T
+        np.testing.assert_allclose((np.hypot(x,y)-1.62)**2+z**2, 0.66**2, atol=1e-12)
+
+    def test_frame_is_orthonormal(self):
+        _, n, b = self.m.frame_at(self.t)
+        tangent = self.m.unit(self.m.knot(self.t+0.0001)-self.m.knot(self.t-0.0001))
+        basis = np.stack([tangent,n,b],axis=-1)
+        np.testing.assert_allclose(basis.transpose(0,2,1)@basis, np.broadcast_to(np.eye(3), basis.shape), atol=1e-10)
+        self.assertTrue(np.all(np.linalg.det(basis)>0.999999))
+
+    def test_horizontal_tangent_bound(self):
+        # Analytic derivative of current fixed (2,3) knot; cannot be vertical.
+        dx = -1.98*np.sin(3*self.t)*np.cos(2*self.t)-2*(1.62+.66*np.cos(3*self.t))*np.sin(2*self.t)
+        dy = -1.98*np.sin(3*self.t)*np.sin(2*self.t)+2*(1.62+.66*np.cos(3*self.t))*np.cos(2*self.t)
+        self.assertGreaterEqual(float(np.hypot(dx,dy).min()), 2*(1.62-.66)-1e-12)
+
+    def test_preview_frame(self):
+        im = self.m.render(1.4)
+        self.assertEqual(im.size,(1080,1920))
+        self.assertEqual(im.mode,'RGB')
+        self.assertGreater(np.asarray(im).std(), 5)
+
+
+class ApolloTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.m = load_module('apollo', APOLLO)
+
+    def test_priority(self):
+        self.assertEqual(self.m.simulate(15,'priority'), (['Guidance','Control','Display'], ['Background'], 15))
+
+    def test_arrival(self):
+        self.assertEqual(self.m.simulate(15,'arrival'), (['Display','Background','Guidance'], ['Control'], 15))
+
+    def test_budget_invariants_valid_domain(self):
+        costs = dict(Display=15,Background=20,Guidance=35,Control=20)
+        for policy in ('priority','arrival'):
+            for interrupts in range(101):
+                done,waiting,budget = self.m.simulate(interrupts,policy)
+                self.assertCountEqual(done+waiting,costs.keys())
+                self.assertGreaterEqual(budget,0)
+                self.assertEqual(sum(costs[j] for j in done)+budget+interrupts,100)
+
+    @unittest.expectedFailure
+    def test_negative_interrupts_should_be_rejected(self):
+        with self.assertRaises(ValueError): self.m.simulate(-1,'arrival')
+
+    @unittest.expectedFailure
+    def test_over_capacity_interrupts_should_be_rejected(self):
+        with self.assertRaises(ValueError): self.m.simulate(101,'priority')
+
+    @unittest.expectedFailure
+    def test_unknown_policy_should_be_rejected(self):
+        with self.assertRaises(ValueError): self.m.simulate(0,'unknown')
+
+
+class ChaplinTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.build = load_module('chaplin_build', CHAPLIN/'build.py')
+
+    def test_hash_matches_reference_algorithm(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)/'source.webm'; p.write_bytes(b'archive fixture')
+            self.assertEqual(self.build.sha256(p), hashlib.sha256(b'archive fixture').hexdigest())
+
+    def test_hash_mismatch_stops_before_ffmpeg(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)/'source.webm'; p.write_bytes(b'not the archive')
+            with patch.object(sys,'argv',['build.py','--source',str(p)]), patch.object(self.build,'run') as run:
+                with self.assertRaisesRegex(SystemExit,'Archive hash mismatch'): self.build.main()
+                run.assert_not_called()
+
+    def test_missing_excerpt_stops_build(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(self.build,'ROOT',Path(tmp)), patch.object(sys,'argv',['build.py','--reuse-excerpt']), patch.object(self.build,'run') as run:
+            with self.assertRaisesRegex(SystemExit,'Missing excerpt'): self.build.main()
+            run.assert_not_called()
+
+    def test_expected_frame_contract(self):
+        self.assertEqual(self.build.LENGTH*self.build.FPS,624)
+
+    def _verify(self, audio, width=1080):
+        calls = []
+        def fake(cmd):
+            calls.append(cmd[0])
+            if cmd[0]=='ffmpeg': return audio.astype(np.float32).tobytes()
+            codec = 'aac' if cmd[-1].endswith('.mp4') else 'pcm_s16le'
+            return json.dumps(dict(streams=[dict(codec_type='video',width=width,height=1920,r_frame_rate='24/1',codec_name='h264'),dict(codec_type='audio',codec_name=codec,sample_rate='44100',channels=2)],format=dict(duration='26'))).encode()
+        with patch('subprocess.check_output',side_effect=fake):
+            runpy.run_path(str(CHAPLIN/'verify.py'))
+        return calls
+
+    def test_verifier_accepts_valid_mocked_streams(self):
+        self.assertEqual(self._verify(np.tile([.2,-.2],1000)), ['ffprobe','ffmpeg']*2)
+
+    def test_verifier_rejects_silence(self):
+        with self.assertRaises(AssertionError): self._verify(np.zeros(1000))
+
+    def test_verifier_rejects_wrong_dimensions(self):
+        with self.assertRaises(AssertionError): self._verify(np.full(1000,.2),width=720)
+
+    @unittest.expectedFailure
+    def test_renderer_rejects_short_decoded_excerpt(self):
+        # Two complete frames, but the contract requires 624. No archive is downloaded.
+        with patch('subprocess.check_output',return_value=bytes(2*360*480)):
+            with self.assertRaises(ValueError): runpy.run_path(str(CHAPLIN/'render.py'))
+
+    @unittest.skipUnless(all((CHAPLIN/name).is_file() for name in ('LoveDataScience_The_Algorithm_of_a_Dance_Original_Piano.mp4','LoveDataScience_The_Algorithm_of_a_Dance_QuickTime.mov')), 'Generated media not checked into Git; run build.py first')
+    def test_actual_media(self):
+        subprocess.run([sys.executable,str(CHAPLIN/'verify.py')],check=True)
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__(); self.ids=set(); self.links=[]
+        self.feed(path.read_text(encoding='utf-8'))
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if 'id' in a: self.ids.add(a['id'])
+        for attr in ('href','src','poster'):
+            if attr in a and a[attr]: self.links.append(a[attr])
+
+
+class PagesTests(unittest.TestCase):
+    def test_all_local_links_and_anchors(self):
+        for page in ROOT.rglob('*.html'):
+            if '.git' in page.parts: continue
+            for link in Page(page).links:
+                u=urlsplit(link)
+                if u.scheme or u.netloc: continue
+                with self.subTest(page=str(page.relative_to(ROOT)),link=link):
+                    target=(page.parent/unquote(u.path)).resolve() if u.path else page
+                    if target.is_dir(): target=target/'index.html'
+                    self.assertTrue(target.is_relative_to(ROOT),str(target))
+                    self.assertTrue(target.is_file(),str(target))
+                    if u.fragment and target.suffix=='.html':
+                        self.assertIn(unquote(u.fragment),Page(target).ids)
+
+if __name__=='__main__': unittest.main()
