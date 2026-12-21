@@ -19,7 +19,11 @@ for ch in ramp:
  a=Image.new('L',(CW,CH)); ImageDraw.Draw(a).text((CW/2,CH/2),ch,anchor='mm',font=af,fill=255);atlas.append(np.asarray(a))
 atlas=np.stack(atlas)
 raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(P/'excerpt.mp4'),'-vf',f'fps={FPS},scale=480:360','-an','-f','rawvideo','-pix_fmt','gray','-'])
-frames=np.frombuffer(raw,dtype=np.uint8).reshape(-1,360,480)
+expected_frames=26*FPS
+frame_bytes=360*480
+if len(raw)!=expected_frames*frame_bytes:
+ raise ValueError(f"Expected {expected_frames} complete 480x360 grayscale frames; received {len(raw)} bytes")
+frames=np.frombuffer(raw,dtype=np.uint8).reshape(expected_frames,360,480)
 # Entire performing area, including both rolls and the broad head sways.
 x1,y1,x2,y2=80,27,458,355
 crop=frames[:,y1:y2,x1:x2]

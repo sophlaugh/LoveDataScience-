@@ -1,5 +1,13 @@
 """Teaching model of limited CPU capacity, not an Apollo AGC emulator."""
 def simulate(interrupts, policy):
+    """Return completed jobs, deferred jobs, and unused CPU units.
+
+    Interrupts are integer teaching-model CPU units between 0 and 100.
+    """
+    if type(interrupts) is not int or not 0 <= interrupts <= 100:
+        raise ValueError("interrupts must be an integer between 0 and 100")
+    if policy not in ("arrival", "priority"):
+        raise ValueError("policy must be 'arrival' or 'priority'")
     budget = 100 - interrupts
     # (name, CPU units, priority); lower priority value is more urgent.
     jobs = [('Display', 15, 3), ('Background', 20, 4),

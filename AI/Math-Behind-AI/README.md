@@ -18,6 +18,8 @@ are transparent educational models, not production AI systems.
 
 ## Start here
 
+If Python, NumPy or matrix multiplication is new to you, complete the [prerequisite lesson](prerequisites/index.html) and [practice workbook](prerequisites/workbook.ipynb) first.
+
 Clone the repository, then open a terminal in the course folder.
 
 ```sh
