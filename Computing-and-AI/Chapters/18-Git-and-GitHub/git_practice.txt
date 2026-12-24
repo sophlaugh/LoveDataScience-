@@ -1,0 +1,13 @@
+# Run the following in a terminal, inside a NEW practice folder.
+# Save the README.md sample shown below before committing.
+git --version
+git init -b main
+git status
+git add README.md
+git commit -m "Document project"
+git switch -c experiment
+# Edit and save README.md, then inspect and record the change.
+git diff
+git add README.md
+git commit -m "Improve documentation"
+git diff main..experiment
