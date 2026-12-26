@@ -3,7 +3,7 @@ Exploring mathematics, data science, AI and creative computing through reproduci
 
 ## Free learning resources
 
-- **[Computation to Intelligence?](Computing-and-AI/)** — [online textbook](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) in 25 illustrated chapters, from early computers to modern large language models, with hands-on exercises.
+- **[Computation to Intelligence](Computing-and-AI/)** — [online textbook](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) in 25 illustrated chapters, from early computers to modern large language models, with hands-on exercises.
 
 - **[The Math Behind AI](AI/Math-Behind-AI/)** — [online course](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/) of five connected projects: a classifier, an optimizer, automatic differentiation, attention and diffusion, with source code and a workbook.
 
