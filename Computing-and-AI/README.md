@@ -1,6 +1,6 @@
-# Computing and Artificial Intelligence
+# Computation to Intelligence?
 
-*From Early Computers to Modern Large Language Models* — Sophy M. Laughing, Ph.D., MBA
+*An Illustrated History of Computing, from Early Machines to Modern AI* — Sophy M. Laughing, Ph.D., MBA
 
 Read the [online textbook](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/).
 
