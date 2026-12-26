@@ -1,4 +1,4 @@
-# Computation to Intelligence?
+# Computation to Intelligence
 
 *An Illustrated History of Computing, from Early Machines to Modern AI* — Sophy M. Laughing, Ph.D., MBA
 
